@@ -497,6 +497,7 @@ function renderSheet(){
 }
 })();
 </script>
-<script>if("serviceWorker" in navigator)addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}));</script>
+<script>if("serviceWorker" in navigator)addEventListener("load",()=>navigator.serviceWorker.register("sw.js",{updateViaCache:"none"}).then(r=>r.update()).catch(()=>{}));
+navigator.serviceWorker&&navigator.serviceWorker.addEventListener("controllerchange",()=>{if(!window.__svReloaded){window.__svReloaded=1;location.reload()}});</script>
 </body>
 </html>
