@@ -1,0 +1,936 @@
+[
+ {
+  "id": "noosa",
+  "name": "Noosa Headland (Granite Bay / Tea Tree)",
+  "area": "Sunshine Coast",
+  "state": "QLD",
+  "lat": -26.378,
+  "lon": 153.098,
+  "mlat": -26.36,
+  "mlon": 153.13,
+  "facing": 20,
+  "base": 11,
+  "river": 0.35,
+  "entry": "Walk the Noosa National Park coastal track to Tea Tree or Granite Bay, enter off the sand at the bay.",
+  "depth": "3 to 12 m rocky reef edges",
+  "species": "Trevally, drummer, tuskfish, occasional queenfish",
+  "best": "North-facing, so it hides from SE swell and SE wind. Avoid NE wind and NE swell. Early morning is clearest.",
+  "rules": "Inside Great Sandy Marine Park, rezoned in May 2024. Check the zone at your exact entry point before you spear; green zones are no-take. Heavy surfer and swimmer traffic, so tow a float and flag.",
+  "status": "check",
+  "fish": [
+   [
+    "bream",
+    "o"
+   ],
+   [
+    "drummer",
+    "o"
+   ],
+   [
+    "tuskfish",
+    "s"
+   ],
+   [
+    "sweetlip",
+    "s"
+   ],
+   [
+    "trevally",
+    "s"
+   ],
+   [
+    "snapper",
+    "s"
+   ],
+   [
+    "parrotfish",
+    "s"
+   ],
+   [
+    "tailor",
+    "s"
+   ],
+   [
+    "kingfish",
+    "r"
+   ],
+   [
+    "mackerel",
+    "r"
+   ],
+   [
+    "coraltrout",
+    "r"
+   ]
+  ]
+ },
+ {
+  "id": "stumers",
+  "name": "Stumers Creek reef",
+  "area": "Sunshine Coast",
+  "state": "QLD",
+  "lat": -26.523,
+  "lon": 153.093,
+  "mlat": -26.52,
+  "mlon": 153.13,
+  "facing": 90,
+  "base": 9,
+  "river": 0.3,
+  "entry": "Swim about 300 m straight out from the creek mouth at Coolum North.",
+  "depth": "3 to 8 m shallow reef",
+  "species": "Snapper, parrotfish, tuskfish",
+  "best": "Clearest after two or more days of light wind and small swell. Avoid after rain because the creek runs tannin-stained water.",
+  "rules": "Great Sandy Marine Park. Check the 2024 zoning map for this stretch before you spear.",
+  "status": "check",
+  "fish": [
+   [
+    "bream",
+    "o"
+   ],
+   [
+    "tuskfish",
+    "s"
+   ],
+   [
+    "snapper",
+    "s"
+   ],
+   [
+    "parrotfish",
+    "s"
+   ],
+   [
+    "sweetlip",
+    "s"
+   ],
+   [
+    "drummer",
+    "s"
+   ],
+   [
+    "flathead",
+    "s"
+   ],
+   [
+    "trevally",
+    "r"
+   ]
+  ]
+ },
+ {
+  "id": "arkwright",
+  "name": "Point Arkwright (Coolum)",
+  "area": "Sunshine Coast",
+  "state": "QLD",
+  "lat": -26.552,
+  "lon": 153.098,
+  "mlat": -26.55,
+  "mlon": 153.14,
+  "facing": 80,
+  "base": 10,
+  "river": 0.15,
+  "entry": "From the southern end of Coolum Beach or the rocks at Point Arkwright.",
+  "depth": "Ledges and reef to about 12 m",
+  "species": "Reef fish, tuskfish, occasional pelagics",
+  "best": "Light winds and small swell. Early morning for the best water.",
+  "rules": "Great Sandy Marine Park. Check the zone for your entry point. Popular with surfers, so tow a float and flag.",
+  "status": "check",
+  "fish": [
+   [
+    "bream",
+    "o"
+   ],
+   [
+    "drummer",
+    "o"
+   ],
+   [
+    "tuskfish",
+    "s"
+   ],
+   [
+    "sweetlip",
+    "s"
+   ],
+   [
+    "snapper",
+    "s"
+   ],
+   [
+    "trevally",
+    "s"
+   ],
+   [
+    "parrotfish",
+    "s"
+   ],
+   [
+    "kingfish",
+    "r"
+   ],
+   [
+    "mackerel",
+    "r"
+   ]
+  ]
+ },
+ {
+  "id": "mudjimba",
+  "name": "Mudjimba (Old Woman) Island",
+  "area": "Sunshine Coast",
+  "state": "QLD",
+  "lat": -26.615,
+  "lon": 153.117,
+  "mlat": -26.615,
+  "mlon": 153.14,
+  "facing": 90,
+  "base": 12,
+  "river": 0.2,
+  "entry": "600 to 700 m open-water swim from Mudjimba Beach. Strong swimmers only, or paddle out.",
+  "depth": "5 to 15 m around the island",
+  "species": "Coral trout, kingfish, bream, crayfish, mackerel in season",
+  "best": "Glassy days only: under 1 m swell and wind under 10 knots for the swim back.",
+  "rules": "Great Sandy Marine Park. Check the zone around the island before you spear. Never swim it alone, and tow a high-visibility float and flag.",
+  "status": "check",
+  "fish": [
+   [
+    "tuskfish",
+    "o"
+   ],
+   [
+    "sweetlip",
+    "o"
+   ],
+   [
+    "coraltrout",
+    "s"
+   ],
+   [
+    "snapper",
+    "s"
+   ],
+   [
+    "trevally",
+    "s"
+   ],
+   [
+    "kingfish",
+    "s"
+   ],
+   [
+    "mackerel",
+    "s"
+   ],
+   [
+    "drummer",
+    "s"
+   ],
+   [
+    "parrotfish",
+    "s"
+   ]
+  ]
+ },
+ {
+  "id": "cartwright",
+  "name": "Point Cartwright (Mooloolaba)",
+  "area": "Sunshine Coast",
+  "state": "QLD",
+  "lat": -26.68,
+  "lon": 153.14,
+  "mlat": -26.68,
+  "mlon": 153.17,
+  "facing": 70,
+  "base": 8,
+  "river": 0.55,
+  "entry": "Off the rocks below the lighthouse or from the beach either side.",
+  "depth": "Reef patches in 4 to 10 m",
+  "species": "Small tuskfish, flathead, sweetlip",
+  "best": "Small swell on an incoming tide. The Mooloolah River dirties it on the run-out.",
+  "rules": "Spearfishing is closed in the Mooloolah River downstream of the Nicklin Way bridge, so stay on the ocean side of the headland. Boats use the channel nearby, so tow a float and flag.",
+  "status": "partial",
+  "fish": [
+   [
+    "bream",
+    "o"
+   ],
+   [
+    "tuskfish",
+    "s"
+   ],
+   [
+    "sweetlip",
+    "s"
+   ],
+   [
+    "flathead",
+    "s"
+   ],
+   [
+    "trevally",
+    "s"
+   ],
+   [
+    "snapper",
+    "s"
+   ],
+   [
+    "drummer",
+    "s"
+   ],
+   [
+    "luderick",
+    "s"
+   ]
+  ]
+ },
+ {
+  "id": "moffat",
+  "name": "Moffat Head (Caloundra)",
+  "area": "Sunshine Coast",
+  "state": "QLD",
+  "lat": -26.8,
+  "lon": 153.145,
+  "mlat": -26.8,
+  "mlon": 153.18,
+  "facing": 100,
+  "base": 8,
+  "river": 0.5,
+  "entry": "Off the rocks between Moffat Beach and Shelly Beach.",
+  "depth": "2 to 8 m rocky reef",
+  "species": "Bream, tarwhine, drummer, tuskfish",
+  "best": "Light westerlies and small swell. Pumicestone Passage outflow clouds it after rain.",
+  "rules": "Inside Moreton Bay Marine Park. Check the zone before you spear. Pumicestone Passage has its own spearfishing closure.",
+  "status": "check",
+  "fish": [
+   [
+    "bream",
+    "o"
+   ],
+   [
+    "drummer",
+    "o"
+   ],
+   [
+    "luderick",
+    "s"
+   ],
+   [
+    "tarwhine",
+    "s"
+   ],
+   [
+    "tuskfish",
+    "s"
+   ],
+   [
+    "flathead",
+    "s"
+   ],
+   [
+    "trevally",
+    "r"
+   ]
+  ]
+ },
+ {
+  "id": "lookout",
+  "name": "Point Lookout (North Stradbroke)",
+  "area": "Brisbane / Straddie",
+  "state": "QLD",
+  "lat": -27.43,
+  "lon": 153.545,
+  "mlat": -27.43,
+  "mlon": 153.57,
+  "facing": 60,
+  "base": 15,
+  "river": 0.05,
+  "entry": "Ferry to Straddie, then enter at Frenchmans, Deadmans or Cylinder headland rocks depending on swell.",
+  "depth": "3 to 15 m off the headlands",
+  "species": "Tuskfish, trevally, drummer, kingfish, mackerel in summer",
+  "best": "The best blue water on this coast when the East Australian Current pushes in. Westerly wind and small SE swell.",
+  "rules": "Inside Moreton Bay Marine Park. Green zones are no-take and there are zones close to the headland, so check the zoning map for your exact spot. Grey nurse shark areas offshore have extra limits.",
+  "status": "check",
+  "fish": [
+   [
+    "drummer",
+    "o"
+   ],
+   [
+    "tuskfish",
+    "o"
+   ],
+   [
+    "bream",
+    "o"
+   ],
+   [
+    "trevally",
+    "s"
+   ],
+   [
+    "kingfish",
+    "s"
+   ],
+   [
+    "sweetlip",
+    "s"
+   ],
+   [
+    "snapper",
+    "s"
+   ],
+   [
+    "mackerel",
+    "s"
+   ],
+   [
+    "parrotfish",
+    "s"
+   ],
+   [
+    "coraltrout",
+    "r"
+   ]
+  ]
+ },
+ {
+  "id": "seaway",
+  "name": "Gold Coast Seaway outer walls",
+  "area": "Gold Coast",
+  "state": "QLD",
+  "lat": -27.939,
+  "lon": 153.432,
+  "mlat": -27.94,
+  "mlon": 153.46,
+  "facing": 90,
+  "base": 7,
+  "river": 1.0,
+  "entry": "From The Spit, outside the rock walls only.",
+  "depth": "3 to 10 m along the walls",
+  "species": "Bream, luderick, mangrove jack, trevally",
+  "best": "Only on the top of a big incoming tide, when clean ocean water floods in. Run-out water is brown.",
+  "rules": "Spearfishing is closed inside the Seaway and the Broadwater. Stay on the ocean side of the walls. Very heavy boat traffic, so a float and flag are essential.",
+  "status": "partial",
+  "fish": [
+   [
+    "bream",
+    "o"
+   ],
+   [
+    "luderick",
+    "o"
+   ],
+   [
+    "trevally",
+    "s"
+   ],
+   [
+    "jack",
+    "s"
+   ],
+   [
+    "flathead",
+    "s"
+   ],
+   [
+    "tailor",
+    "s"
+   ],
+   [
+    "tarwhine",
+    "s"
+   ],
+   [
+    "queenfish",
+    "r"
+   ]
+  ]
+ },
+ {
+  "id": "narrowneck",
+  "name": "Narrow Neck reef",
+  "area": "Gold Coast",
+  "state": "QLD",
+  "lat": -27.995,
+  "lon": 153.432,
+  "mlat": -28.0,
+  "mlon": 153.46,
+  "facing": 90,
+  "base": 8,
+  "river": 0.25,
+  "entry": "Swim out from Narrow Neck beach to the artificial sandbag reef.",
+  "depth": "2 to 10 m",
+  "species": "Tailor, trevally, bream, occasional pelagics",
+  "best": "Tiny swell and offshore westerlies. A good first shore dive.",
+  "rules": "No marine park zone here. Normal Queensland size and bag limits apply.",
+  "status": "open",
+  "fish": [
+   [
+    "bream",
+    "o"
+   ],
+   [
+    "tailor",
+    "s"
+   ],
+   [
+    "trevally",
+    "s"
+   ],
+   [
+    "tarwhine",
+    "s"
+   ],
+   [
+    "flathead",
+    "s"
+   ],
+   [
+    "mackerel",
+    "r"
+   ]
+  ]
+ },
+ {
+  "id": "burleigh",
+  "name": "Burleigh Heads",
+  "area": "Gold Coast",
+  "state": "QLD",
+  "lat": -28.089,
+  "lon": 153.458,
+  "mlat": -28.09,
+  "mlon": 153.49,
+  "facing": 40,
+  "base": 8,
+  "river": 0.4,
+  "entry": "Off the rocks on the northern side of the headland.",
+  "depth": "2 to 8 m boulders and reef",
+  "species": "Drummer, bream, tarwhine, trevally",
+  "best": "Small swell and SW to W wind. Tallebudgera Creek clouds it on the run-out.",
+  "rules": "Spearfishing is closed in Tallebudgera Creek, upstream of a line from the eastern tip of Burleigh Heads. Stay on the ocean side.",
+  "status": "partial",
+  "fish": [
+   [
+    "bream",
+    "o"
+   ],
+   [
+    "drummer",
+    "o"
+   ],
+   [
+    "luderick",
+    "s"
+   ],
+   [
+    "tarwhine",
+    "s"
+   ],
+   [
+    "trevally",
+    "s"
+   ],
+   [
+    "tailor",
+    "s"
+   ],
+   [
+    "tuskfish",
+    "r"
+   ]
+  ]
+ },
+ {
+  "id": "snapper",
+  "name": "Snapper Rocks / Point Danger",
+  "area": "Gold Coast",
+  "state": "QLD/NSW",
+  "lat": -28.163,
+  "lon": 153.551,
+  "mlat": -28.16,
+  "mlon": 153.58,
+  "facing": 25,
+  "base": 9,
+  "river": 0.6,
+  "entry": "Off the rocks at Point Danger or the north side of Snapper Rocks.",
+  "depth": "2 to 10 m",
+  "species": "Drummer, bream, trevally, tailor",
+  "best": "Glassy days with tiny swell only. Very busy surf break, so dive outside surf hours. The Tweed River dirties it on the run-out.",
+  "rules": "The NSW\u2013QLD border runs across Point Danger. Spearfishing is closed in the Tweed River and its entrance. Spear only away from surfers, and tow a float and flag.",
+  "status": "partial",
+  "fish": [
+   [
+    "drummer",
+    "o"
+   ],
+   [
+    "bream",
+    "o"
+   ],
+   [
+    "luderick",
+    "s"
+   ],
+   [
+    "tailor",
+    "s"
+   ],
+   [
+    "trevally",
+    "s"
+   ],
+   [
+    "tarwhine",
+    "s"
+   ],
+   [
+    "kingfish",
+    "r"
+   ]
+  ]
+ },
+ {
+  "id": "fingal",
+  "name": "Fingal Head",
+  "area": "Tweed",
+  "state": "NSW",
+  "lat": -28.199,
+  "lon": 153.572,
+  "mlat": -28.2,
+  "mlon": 153.6,
+  "facing": 75,
+  "base": 11,
+  "river": 0.5,
+  "entry": "Off the basalt rocks at the headland, or the 20 m at either end of the beach.",
+  "depth": "3 to 10 m rocky reef",
+  "species": "Drummer, luderick, kingfish, bream",
+  "best": "Westerly wind and small swell on an incoming tide.",
+  "rules": "Cook Island Aquatic Reserve, just offshore, is closed to spearfishing. NSW ocean beaches are closed to spearfishing except 20 m at each end, so stay on the headland. Pay the NSW fishing fee.",
+  "status": "partial",
+  "fish": [
+   [
+    "drummer",
+    "o"
+   ],
+   [
+    "luderick",
+    "o"
+   ],
+   [
+    "bream",
+    "o"
+   ],
+   [
+    "kingfish",
+    "s"
+   ],
+   [
+    "trevally",
+    "s"
+   ],
+   [
+    "snapper",
+    "s"
+   ],
+   [
+    "groper",
+    "s"
+   ],
+   [
+    "tailor",
+    "s"
+   ]
+  ]
+ },
+ {
+  "id": "cabarita",
+  "name": "Norries Head (Cabarita)",
+  "area": "Tweed",
+  "state": "NSW",
+  "lat": -28.33,
+  "lon": 153.571,
+  "mlat": -28.33,
+  "mlon": 153.6,
+  "facing": 90,
+  "base": 10,
+  "river": 0.15,
+  "entry": "Off the rocks at Norries Headland.",
+  "depth": "3 to 10 m",
+  "species": "Drummer, bream, tailor, trevally",
+  "best": "Small swell and W to NW wind.",
+  "rules": "NSW ocean beaches are closed except 20 m at each end, so dive off the headland. Blue groper cannot be speared in NSW. Pay the NSW fishing fee.",
+  "status": "open",
+  "fish": [
+   [
+    "drummer",
+    "o"
+   ],
+   [
+    "bream",
+    "o"
+   ],
+   [
+    "luderick",
+    "s"
+   ],
+   [
+    "trevally",
+    "s"
+   ],
+   [
+    "tailor",
+    "s"
+   ],
+   [
+    "snapper",
+    "r"
+   ],
+   [
+    "groper",
+    "r"
+   ]
+  ]
+ },
+ {
+  "id": "hastings",
+  "name": "Hastings Point",
+  "area": "Tweed",
+  "state": "NSW",
+  "lat": -28.361,
+  "lon": 153.581,
+  "mlat": -28.36,
+  "mlon": 153.61,
+  "facing": 90,
+  "base": 9,
+  "river": 0.35,
+  "entry": "Off the rocky point at the creek mouth.",
+  "depth": "2 to 8 m rock platform and reef",
+  "species": "Bream, luderick, drummer",
+  "best": "Small swell and westerlies on an incoming tide.",
+  "rules": "Cudgera Creek behind the point is closed to spearfishing. NSW ocean beach closures apply on the sand either side. Pay the NSW fishing fee.",
+  "status": "partial",
+  "fish": [
+   [
+    "bream",
+    "o"
+   ],
+   [
+    "luderick",
+    "o"
+   ],
+   [
+    "drummer",
+    "s"
+   ],
+   [
+    "tarwhine",
+    "s"
+   ],
+   [
+    "flathead",
+    "s"
+   ],
+   [
+    "trevally",
+    "r"
+   ]
+  ]
+ },
+ {
+  "id": "lennox",
+  "name": "Lennox Point",
+  "area": "Byron / Ballina",
+  "state": "NSW",
+  "lat": -28.796,
+  "lon": 153.598,
+  "mlat": -28.79,
+  "mlon": 153.63,
+  "facing": 20,
+  "base": 10,
+  "river": 0.1,
+  "entry": "Off the boulders at the point, away from the surf break.",
+  "depth": "3 to 10 m boulder reef",
+  "species": "Drummer, luderick, tailor, trevally",
+  "best": "North-facing, so it handles SE swell and SE wind. Avoid NE wind.",
+  "rules": "Inside Cape Byron Marine Park. Sanctuary zones are no-take, and Cape Byron and Broken Head to the north are sanctuary zones. Check the zone at Lennox before you spear.",
+  "status": "check",
+  "fish": [
+   [
+    "drummer",
+    "o"
+   ],
+   [
+    "luderick",
+    "o"
+   ],
+   [
+    "bream",
+    "o"
+   ],
+   [
+    "groper",
+    "s"
+   ],
+   [
+    "tailor",
+    "s"
+   ],
+   [
+    "trevally",
+    "s"
+   ],
+   [
+    "kingfish",
+    "r"
+   ]
+  ]
+ },
+ {
+  "id": "flatrock",
+  "name": "Flat Rock (Skennars Head)",
+  "area": "Byron / Ballina",
+  "state": "NSW",
+  "lat": -28.83,
+  "lon": 153.603,
+  "mlat": -28.83,
+  "mlon": 153.63,
+  "facing": 90,
+  "base": 9,
+  "river": 0.2,
+  "entry": "Off the rock shelf at Flat Rock, best around high tide.",
+  "depth": "1 to 6 m shallow reef",
+  "species": "Bream, luderick, drummer",
+  "best": "Very small swell and westerly wind. Shallow, so it stirs up quickly.",
+  "rules": "South of Cape Byron Marine Park. NSW ocean beach closures apply on the sand. Blue groper cannot be speared. Pay the NSW fishing fee.",
+  "status": "open",
+  "fish": [
+   [
+    "bream",
+    "o"
+   ],
+   [
+    "luderick",
+    "o"
+   ],
+   [
+    "drummer",
+    "s"
+   ],
+   [
+    "tarwhine",
+    "s"
+   ],
+   [
+    "groper",
+    "r"
+   ]
+  ]
+ },
+ {
+  "id": "evans",
+  "name": "Evans Head headlands",
+  "area": "Northern Rivers",
+  "state": "NSW",
+  "lat": -29.12,
+  "lon": 153.44,
+  "mlat": -29.12,
+  "mlon": 153.47,
+  "facing": 50,
+  "base": 10,
+  "river": 0.4,
+  "entry": "Off the rocks at Goanna Headland or Main Beach headland.",
+  "depth": "3 to 12 m",
+  "species": "Kingfish, drummer, snapper, bream",
+  "best": "Small swell and W wind. Keep away from the river mouth on the run-out.",
+  "rules": "The Evans River is closed to spearfishing, plus 50 m off the northern breakwall. NSW ocean beach closures apply on the sand. Pay the NSW fishing fee.",
+  "status": "partial",
+  "fish": [
+   [
+    "drummer",
+    "o"
+   ],
+   [
+    "bream",
+    "o"
+   ],
+   [
+    "kingfish",
+    "s"
+   ],
+   [
+    "snapper",
+    "s"
+   ],
+   [
+    "trevally",
+    "s"
+   ],
+   [
+    "luderick",
+    "s"
+   ],
+   [
+    "groper",
+    "s"
+   ],
+   [
+    "tailor",
+    "s"
+   ]
+  ]
+ },
+ {
+  "id": "angourie",
+  "name": "Angourie Point",
+  "area": "Northern Rivers",
+  "state": "NSW",
+  "lat": -29.48,
+  "lon": 153.368,
+  "mlat": -29.48,
+  "mlon": 153.4,
+  "facing": 60,
+  "base": 12,
+  "river": 0.3,
+  "entry": "Off the rocks at Angourie Point or the Blue Pools side.",
+  "depth": "3 to 15 m",
+  "species": "Kingfish, snapper, drummer, mackerel in summer",
+  "best": "Small swell and W to SW wind. Classic northern NSW shore dive.",
+  "rules": "Spearfishing is closed from the Yamba training wall to 20 m south of Yamba Point, so Yamba is off limits but Angourie is outside that closure. NSW ocean beach closures apply on the sand. Pay the NSW fishing fee.",
+  "status": "open",
+  "fish": [
+   [
+    "drummer",
+    "o"
+   ],
+   [
+    "luderick",
+    "o"
+   ],
+   [
+    "kingfish",
+    "s"
+   ],
+   [
+    "snapper",
+    "s"
+   ],
+   [
+    "bream",
+    "o"
+   ],
+   [
+    "trevally",
+    "s"
+   ],
+   [
+    "groper",
+    "s"
+   ],
+   [
+    "mackerel",
+    "r"
+   ]
+  ]
+ }
+]

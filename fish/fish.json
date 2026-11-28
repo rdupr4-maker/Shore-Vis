@@ -1,0 +1,270 @@
+{
+ "bream": {
+  "name": "Yellowfin bream",
+  "sci": "Acanthopagrus australis",
+  "qld": "Min 25 cm \u00b7 30 in total with tarwhine and pikey bream",
+  "nsw": "Min 25 cm \u00b7 10 in total with tarwhine",
+  "tip": "Silver with yellow tail and fins. Hangs around rocks and wash zones.",
+  "img": "fish/bream.jpg",
+  "credit": {
+   "artist": "Photographer: Mark McGrouther, Rights holder: Australian Museum, Attribution 3.0",
+   "license": "CC BY 3.0 au",
+   "page": "https://commons.wikimedia.org/wiki/File:Acanthopagrus_australis_ALA.jpg"
+  },
+  "eat": 4,
+  "flesh": "Sweet white flesh",
+  "cook": "Whole on the BBQ or pan-fried"
+ },
+ "tarwhine": {
+  "name": "Tarwhine",
+  "sci": "Rhabdosargus sarba",
+  "qld": "Min 25 cm \u00b7 30 in total with bream",
+  "nsw": "Min 20 cm \u00b7 10 in total with bream",
+  "tip": "Like a bream with gold stripes along the body and a blunt head.",
+  "img": "fish/tarwhine.jpg",
+  "credit": {
+   "artist": "James K. Douch",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Rhabdosargus_sarba_302655426_(cropped).jpg"
+  },
+  "eat": 3,
+  "flesh": "Soft, mild white flesh",
+  "cook": "Pan-fry fillets fresh"
+ },
+ "luderick": {
+  "name": "Luderick (blackfish)",
+  "sci": "Girella tricuspidata",
+  "qld": "Min 30 cm \u00b7 10",
+  "nsw": "Min 27 cm \u00b7 10",
+  "tip": "Thin dark vertical bars. Grazes weed on rocks, often in schools near river mouths.",
+  "img": "fish/luderick.jpg",
+  "credit": {
+   "artist": "Richard Ling from NSW, Australia",
+   "license": "CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Girella_tricuspidata.jpg"
+  },
+  "eat": 3,
+  "flesh": "Firm, can taste weedy",
+  "cook": "Bleed and gut straight away, then fry or smoke"
+ },
+ "drummer": {
+  "name": "Black drummer (rock blackfish)",
+  "sci": "Girella elevata",
+  "qld": "No size limit \u00b7 general limit 20",
+  "nsw": "Min 30 cm \u00b7 10",
+  "tip": "Dark, thick-set and powerful. Lives in white water against the rocks.",
+  "img": "fish/drummer.jpg",
+  "credit": {
+   "artist": "Cabrils",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Girella_elevata.jpg"
+  },
+  "eat": 2,
+  "flesh": "Strong and weedy unless bled",
+  "cook": "Bleed on the spot, skin it, curry or fish cakes"
+ },
+ "tuskfish": {
+  "name": "Tuskfish",
+  "sci": "Choerodon spp.",
+  "qld": "Min 30 cm \u00b7 6 in total, all tuskfish",
+  "nsw": "No size limit \u00b7 general limit 20",
+  "tip": "Wrasse with blue tusk-like teeth. Venus tuskfish are the common local one.",
+  "img": "fish/tuskfish.jpg",
+  "credit": {
+   "artist": "(c) Valentin Moser, some rights reserved (CC BY)",
+   "license": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Graphic_Tuskfish,_Noumea,_New_Caledonia_imported_from_iNaturalist_photo_31575416.jpg"
+  },
+  "eat": 5,
+  "flesh": "Firm, sweet white flesh",
+  "cook": "Any way. A top table fish"
+ },
+ "snapper": {
+  "name": "Snapper",
+  "sci": "Chrysophrys auratus",
+  "qld": "Min 35 cm \u00b7 4, only 1 over 70 cm \u00b7 winter closed season",
+  "nsw": "Min 30 cm \u00b7 10",
+  "tip": "Pink with blue spots. Big ones get a hump on the head. Shy, so stalk slowly.",
+  "img": null,
+  "eat": 5,
+  "flesh": "Sweet, flaky white flesh",
+  "cook": "Whole baked, BBQ or sashimi"
+ },
+ "tailor": {
+  "name": "Tailor",
+  "sci": "Pomatomus saltatrix",
+  "qld": "Min 35 cm \u00b7 20",
+  "nsw": "Min 30 cm \u00b7 10",
+  "tip": "Green-silver with sharp teeth. Runs in schools through the wash, mostly in winter.",
+  "img": "fish/tailor.jpg",
+  "credit": {
+   "artist": "SEFSC Pascagoula Laboratory; Collection of Brandi Noble, NOAA/NMFS/SEFSC.",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Fish4397_-_Flickr_-_NOAA_Photo_Library.jpg"
+  },
+  "eat": 3,
+  "flesh": "Soft, oily flesh that spoils fast",
+  "cook": "Eat the same day, smoked or grilled"
+ },
+ "trevally": {
+  "name": "Trevally",
+  "sci": "Caranx spp.",
+  "qld": "No size limit \u00b7 20 in total, all trevally",
+  "nsw": "Silver trevally min 30 cm \u00b7 10 in total",
+  "tip": "Fast silver schooling fish that swim past to check you out. Giant trevally shown.",
+  "img": "fish/trevally.jpg",
+  "credit": {
+   "artist": "Dr. Dwayne Meadows, NOAA/NMFS/OPR",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Caranx_ignobilis.jpg"
+  },
+  "eat": 2,
+  "flesh": "Dark, strong-tasting flesh",
+  "cook": "Bleed it. Smaller ones as sashimi or curry"
+ },
+ "kingfish": {
+  "name": "Yellowtail kingfish",
+  "sci": "Seriola lalandi",
+  "qld": "Min 60 cm \u00b7 2",
+  "nsw": "Min 65 cm \u00b7 5",
+  "tip": "Bright yellow tail and a yellow stripe down the side. Very strong, so use a float line.",
+  "img": "fish/kingfish.jpg",
+  "credit": {
+   "artist": "brian gratwicke",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Yellowtail_amberjack.jpg"
+  },
+  "eat": 4,
+  "flesh": "Firm, rich flesh",
+  "cook": "Sashimi or seared. Fish under 1 m eat best"
+ },
+ "mackerel": {
+  "name": "Spanish mackerel",
+  "sci": "Scomberomorus commerson",
+  "qld": "Min 75 cm \u00b7 1 per person \u00b7 closed seasons apply",
+  "nsw": "Min 75 cm \u00b7 5",
+  "tip": "Long, fast and silver with wavy bars. Summer visitor on clean blue-water days.",
+  "img": "fish/mackerel.jpg",
+  "credit": {
+   "artist": "Wikimedia Commons",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Sccom_u0.gif"
+  },
+  "eat": 5,
+  "flesh": "Firm, rich white flesh",
+  "cook": "Cutlets on the BBQ, or smoked"
+ },
+ "coraltrout": {
+  "name": "Coral trout",
+  "sci": "Plectropomus leopardus",
+  "qld": "Min 38 cm \u00b7 7 in total, all trout \u00b7 reef fish closures in Oct\u2013Nov",
+  "nsw": "No size limit \u00b7 general limit 20",
+  "tip": "Red to pink with small blue spots. Hides under ledges.",
+  "img": "fish/coraltrout.jpg",
+  "credit": {
+   "artist": "portioid",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Plectropomus_leopardus_325460162.jpg"
+  },
+  "eat": 5,
+  "flesh": "Delicate, sweet white flesh",
+  "cook": "Steamed whole or pan-fried"
+ },
+ "jack": {
+  "name": "Mangrove jack",
+  "sci": "Lutjanus argentimaculatus",
+  "qld": "Min 35 cm \u00b7 5",
+  "nsw": "No size limit \u00b7 5",
+  "tip": "Copper-red. Sits deep in structure near river walls and rock bars.",
+  "img": "fish/jack.jpg",
+  "credit": {
+   "artist": "Fanchon Varenne (IFREMER, D\u00e9l\u00e9gation oc\u00e9an Indien (DOI), D\u00e9partement Ressources ",
+   "license": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Vivaneau_des_mangroves_(Lutjanus_argentimaculatus)_(Ifremer_00761-87296).jpg"
+  },
+  "eat": 5,
+  "flesh": "Firm, sweet white flesh",
+  "cook": "Pan-fried or battered"
+ },
+ "flathead": {
+  "name": "Dusky flathead",
+  "sci": "Platycephalus fuscus",
+  "qld": "40\u201375 cm only \u00b7 5",
+  "nsw": "36\u201370 cm only \u00b7 5",
+  "tip": "Lies buried in sand at the edge of the reef. Look for eyes in the sand.",
+  "img": "fish/flathead.jpg",
+  "credit": {
+   "artist": "Richard Ling from NSW, Australia",
+   "license": "CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Platycephalus_fuscus_1.jpg"
+  },
+  "eat": 5,
+  "flesh": "Mild, flaky white flesh",
+  "cook": "Beer-battered or crumbed fillets"
+ },
+ "sweetlip": {
+  "name": "Grass emperor (sweetlip)",
+  "sci": "Lethrinus laticaudis",
+  "qld": "Min 30 cm \u00b7 10",
+  "nsw": "No size limit \u00b7 general limit 20",
+  "tip": "Olive with blue lines on the face. Cruises weedy reef and sand edges.",
+  "img": "fish/sweetlip.jpg",
+  "credit": {
+   "artist": "(c) Luke Lythgoe, some rights reserved (CC BY)",
+   "license": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Grass_Emperor,_VVHH_65,_Florence_Bay_QLD_4819,_Australia_imported_from_iNaturalist_photo_449604911.jpg"
+  },
+  "eat": 4,
+  "flesh": "Firm white flesh",
+  "cook": "Pan-fried fillets or whole on the BBQ"
+ },
+ "parrotfish": {
+  "name": "Parrotfish",
+  "sci": "Scarus spp.",
+  "qld": "Min 25 cm \u00b7 5 per species",
+  "nsw": "No size limit \u00b7 general limit 20",
+  "tip": "Bright blue-green with a beak. Easy to approach. Blue-barred parrotfish shown.",
+  "img": "fish/parrotfish.jpg",
+  "credit": {
+   "artist": "Amada44",
+   "license": "CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Scarus_ghobban_0870.jpg"
+  },
+  "eat": 4,
+  "flesh": "Soft, sweet white flesh",
+  "cook": "Pan-fry fresh fillets. Better than people expect"
+ },
+ "queenfish": {
+  "name": "Giant queenfish",
+  "sci": "Scomberoides commersonnianus",
+  "qld": "Min 50 cm \u00b7 5",
+  "nsw": "No size limit \u00b7 general limit 20",
+  "tip": "Silver with dark blotches along the side. Patrols river mouths and headlands.",
+  "img": "fish/queenfish.jpg",
+  "credit": {
+   "artist": "portioid",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Scomberoides_commersonnianus_322333735.jpg"
+  },
+  "eat": 3,
+  "flesh": "Firm, slightly dry flesh",
+  "cook": "Sashimi, or marinate before grilling"
+ },
+ "groper": {
+  "name": "Eastern blue groper",
+  "sci": "Achoerodus viridis",
+  "qld": "No size limit \u00b7 general limit 20 (rare in QLD)",
+  "nsw": "NO TAKE. Release only, never spear",
+  "tip": "Big, curious blue or brown wrasse. Protected in NSW, so look but don't shoot.",
+  "protected": "nsw",
+  "img": "fish/groper.jpg",
+  "credit": {
+   "artist": "(c) Tim, some rights reserved (CC BY)",
+   "license": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Eastern_Blue_Groper,_Shelly_Beach_imported_from_iNaturalist_photo_444489349.jpg"
+  },
+  "eat": 3,
+  "flesh": "Firm white flesh",
+  "cook": "Protected in NSW. Don't take one"
+ }
+}
