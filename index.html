@@ -119,7 +119,8 @@ button{font:inherit;color:inherit}
 .hbars div{flex:1;border-radius:3px 3px 0 0;min-width:0}
 .hlab{display:flex;justify-content:space-between;font-family:var(--mono);font-size:.66rem;color:var(--muted)}
 .week{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}
-.week div{border-radius:8px;text-align:center;padding:5px 0;color:#06121a;font-family:var(--display);font-weight:800}
+.week button{border:0;border-radius:8px;text-align:center;padding:5px 0;color:#06121a;font-family:var(--display);font-weight:800;font-size:1rem;cursor:pointer;opacity:.55}
+.week button[aria-pressed="true"]{opacity:1;box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--fg)}
 .week small{display:block;font-family:var(--body);font-weight:600;font-size:.64rem}
 .facts{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 14px;margin:0}
 .facts dt{font-size:.8rem;color:var(--muted);font-weight:600;padding-top:2px}
@@ -391,6 +392,7 @@ function init(D){
   $("vMap").onclick=()=>setView("map");$("vList").onclick=()=>setView("list");
   const setSort=v=>{state.sort=v;save("sv-sort",v);$("sVis").setAttribute("aria-pressed",v==="vis");$("sNear").setAttribute("aria-pressed",v==="near");render()};
   $("sVis").onclick=()=>setSort("vis");$("sNear").onclick=()=>setSort("near");
+  $("sheet").addEventListener("click",e=>{const b=e.target.closest(".wk");if(!b)return;state.day=b.dataset.d;const y=scrollY;render();scrollTo(0,y)});
   $("rows").onclick=e=>{const b=e.target.closest(".row");if(b)selectSpot(b.dataset.id,true)};
   addEventListener("resize",()=>{clearTimeout(state.rt);state.rt=setTimeout(()=>{if(state.view==="map")renderMap()},200)});
   $("vMap").setAttribute("aria-pressed",state.view==="map");$("vList").setAttribute("aria-pressed",state.view==="list");
@@ -447,12 +449,12 @@ function renderSheet(){
   const statusTxt={open:"Spearing allowed",partial:"Closures nearby",check:"Check zoning first"}[m.status];
   const exp=exposure(s.sdir[i]??90,m.facing);
   const swc=h.Emix<0.6?"g":h.Emix<1.2?"y":"r",swd=h.Emix<0.6?"Small":h.Emix<1.2?"Moderate":"Big";
-  const ws=s.wind[i]??0,wdc=ws<6||h.on12<-4?"g":h.on12>8?"r":"y",wdd=ws<6?"Light":h.on12<-4?"Offshore (good)":h.on12>8?"Onshore (bad)":"Cross-shore";
+  const ws=Math.round(s.wind[i]??0),wdc=ws<6||h.on12<-4?"g":h.on12>8?"r":"y",wdd=ws<6?"Light":h.on12<-4?"Offshore (good)":h.on12>8?"Onshore (bad)":"Cross-shore";
   const rc=h.R<5?"g":h.R<20?"y":"r",rd=h.R<5?"Dry":h.R<20?"Some rain":"Wet";
   const sst=s.sst[i];
   const tideTxt=S.tides.map(t=>`${t[0]} ${h12(t[1])}`).join(", ")||"–";
   const bars=S.idx.map(j=>{const vv=H[j].vis;return `<div title="${hh(j)}: about ${vv.toFixed(0)} m" style="height:${Math.max(8,Math.min(100,vv/16*100))}%;background:${colOf(scoreOf(vv))};${H[j].rough?"opacity:.4":""}"></div>`}).join("");
-  const week=state.dates.map(dd=>{const x=daySummary(m,dd);return `<div style="background:${colOf(x.score)}">${x.score}<small>${dayLabel(dd)}</small></div>`}).join("");
+  const week=state.dates.map(dd=>{const x=daySummary(m,dd);return `<button class="wk" data-d="${dd}" aria-pressed="${dd===state.day}" aria-label="Show ${dayLabel(dd)}" style="background:${colOf(x.score)}">${x.score}<small>${dayLabel(dd)}</small></button>`}).join("");
   const st=m.state.includes("QLD")&&m.state.includes("NSW")?["qld","nsw"]:m.state==="NSW"?["nsw"]:["qld"];
   const fish=(m.fish||[]).map(([id,l])=>{const f=FISH[id];if(!f)return"";const L=LIKE[l]||LIKE.s;
     const lim=st.map(x=>`<div><span class="st">${x.toUpperCase()}</span> <span class="${f.protected===x?"no":""}">${esc(f[x])}</span></div>`).join("");
@@ -467,14 +469,14 @@ function renderSheet(){
     <p class="why">${esc(why(m,S))}</p>
     <div class="stats">
       <div class="stat"><span class="label">Swell</span><span class="v ${swc} num">${(s.swell[i]??0).toFixed(1)} m</span><span class="d">${swd} · ${(s.per[i]??0).toFixed(0)}s from ${compass(s.sdir[i])}${exp<0.6?", sheltered":""}</span></div>
-      <div class="stat"><span class="label">Wind</span><span class="v ${wdc} num">${ws} kn</span><span class="d">${wdd} · from ${compass(s.wdir[i])} · gusts ${s.gust[i]??"–"}</span></div>
+      <div class="stat"><span class="label">Wind</span><span class="v ${wdc} num">${ws} kn</span><span class="d">${wdd} · from ${compass(s.wdir[i])} · gusts ${s.gust[i]==null?"–":Math.round(s.gust[i])}</span></div>
       <div class="stat"><span class="label">Rain, 3 days</span><span class="v ${rc} num">${h.R.toFixed(0)} mm</span><span class="d">${rd}</span></div>
       <div class="stat"><span class="label">Tide</span><span class="v num">${h.tr>0?"Rising":h.tr<0?"Falling":"Turning"}</span><span class="d">${tideTxt}</span></div>
-      <div class="stat"><span class="label">Water</span><span class="v num">${sst??"–"}°C</span><span class="d">${(sst??0)>=25?"Warm blue water":(sst??0)>=22?"Comfortable":"Cool, wear 5 mm"}</span></div>
+      <div class="stat"><span class="label">Water</span><span class="v num">${sst==null?"–":sst.toFixed(1)}°C</span><span class="d">${(sst??0)>=25?"Warm blue water":(sst??0)>=22?"Comfortable":"Cool, wear 5 mm"}</span></div>
       <div class="stat"><span class="label">Good day</span><span class="v num">${m.base} m</span><span class="d">Typical best vis here</span></div>
     </div>
     <div><span class="label">Visibility through the day</span><div class="hbars" style="margin-top:8px">${bars}</div><div class="hlab"><span>${h12(S.idx[0])}</span><span>${h12(S.idx[S.idx.length-1])}</span></div></div>
-    <div><span class="label">Next 7 days</span><div class="week" style="margin-top:8px">${week}</div></div>
+    <div><span class="label">Next 7 days · tap a day</span><div class="week" style="margin-top:8px">${week}</div></div>
   </div>
   <div class="panel">
     <h3>Getting in</h3>
