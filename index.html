@@ -171,6 +171,18 @@ details.more ul{margin:0;padding-left:18px;display:flex;flex-direction:column;ga
 .loading{color:var(--muted);text-align:center;padding:40px 0;font-family:var(--mono);font-size:.85rem}
 @media (prefers-reduced-motion:no-preference){.day,.row,.chip,.btn{transition:border-color .15s,background .15s}}
 </style>
+<link rel="stylesheet" href="lib/leaflet.css">
+<script src="lib/leaflet.js"></script>
+<style>
+#lmap{height:min(68vh,620px);background:#031018;font-family:var(--body)}
+.mapbox.setting #lmap{cursor:crosshair}
+.lpin{width:26px;height:26px;border-radius:50%;border:2.5px solid #06121a;display:grid;place-items:center;font-family:var(--display);font-weight:900;font-size:14px;color:#06121a;box-shadow:0 1px 4px rgba(0,0,0,.5)}
+.lpin.on{outline:3px solid #fff;outline-offset:2px}
+.lme{width:14px;height:14px;border-radius:50%;background:#fff;border:3px solid var(--accent)}
+.ltown{color:#e6f0f2;font-weight:600;font-size:12px;white-space:nowrap;text-shadow:0 0 3px #000,0 0 3px #000;pointer-events:none}
+.leaflet-container a.leaflet-control-zoom-in,.leaflet-container a.leaflet-control-zoom-out{background:var(--panel);color:var(--fg);border-color:var(--line)}
+.leaflet-bar{border:1px solid var(--line)!important}
+</style>
 </head>
 <body>
 
@@ -198,6 +210,7 @@ details.more ul{margin:0;padding-left:18px;display:flex;flex-direction:column;ga
 
   <div id="mapview">
     <div class="mapbox" id="mapbox">
+      <div id="lmap" hidden></div>
       <svg id="map" role="img" aria-label="Satellite map of dive spots, numbered by visibility score"></svg>
       <div class="hint" id="maphint" hidden>Tap the map where you are. Distances will be measured from there.</div>
       <span class="credit">Imagery © EOX Sentinel-2 cloudless 2020</span>
@@ -440,7 +453,36 @@ function renderList(rows){
   rows.sort(state.sort==="near"?(a,b)=>a.d.k-b.d.k:rank);
   $("rows").innerHTML=rows.map(({m,S,d})=>{const v=verdictOf(S.score);return `<button class="row" data-id="${m.id}"><img src="${esc(SAT.spots[m.id].src)}" alt=""><span class="t"><b>${esc(m.name)}</b><span>${esc(m.area)} · ${d.txt}</span></span><span class="s"><span class="verdict" style="color:${S.rough?"var(--bad)":v[1]}">${S.rough?"Rough":v[0]}</span><small>${S.score}/10 · ~${S.vis.toFixed(0)} m</small></span></button>`}).join("");
 }
+let LM=null,LPINS=null,LTOWNS=null,lastFit="";
+function leafletMap(){
+  if(LM)return LM;if(!window.L||state.noTiles)return null;
+  const el=$("lmap");el.hidden=false;$("map").style.display="none";
+  LM=L.map(el,{attributionControl:false,minZoom:3,maxZoom:17,zoomSnap:0.5,worldCopyJump:true});
+  const t=L.tileLayer("https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless-2020_3857/default/g/{z}/{y}/{x}.jpg",{maxNativeZoom:15,maxZoom:17}).addTo(LM);
+  let ok=0,bad=0;t.on("tileload",()=>ok++);
+  t.on("tileerror",()=>{if(++bad>5&&!ok&&LM){state.noTiles=true;LM.remove();LM=null;el.hidden=true;$("map").style.display="";renderMap()}});
+  LTOWNS=L.layerGroup().addTo(LM);LPINS=L.layerGroup().addTo(LM);
+  LM.on("click",e=>{if(!state.setting)return;const ll=e.latlng.wrap();origin={id:"custom",name:"your pin",lat:ll.lat,lon:ll.lng};save("sv-origin",JSON.stringify(origin));$("origin").value="custom";setting(false);render()});
+  LM.on("zoomend",drawTowns);
+  return LM;
+}
+function drawTowns(){if(!LM)return;LTOWNS.clearLayers();const z=LM.getZoom();
+  TOWNS.filter(t=>z>=6.5||t[3]).forEach(([n,la,lo])=>L.marker([la,lo],{interactive:false,keyboard:false,icon:L.divIcon({className:"",html:`<span class="ltown" style="position:absolute;right:16px;top:-8px">${esc(n)}</span>`,iconSize:[0,0]})}).addTo(LTOWNS))}
+function renderLeaflet(rows){
+  LM.invalidateSize();LPINS.clearLayers();
+  rows.slice().sort((a,b)=>a.S.vis-b.S.vis).forEach(({m,S})=>{
+    const mk=L.marker([m.lat,m.lon],{title:m.name,riseOnHover:true,zIndexOffset:state.sel===m.id?1000:Math.round(S.vis*10),
+      icon:L.divIcon({className:"",html:`<div class="lpin${state.sel===m.id?" on":""}" style="background:${S.rough?"var(--bad)":colOf(S.score)}" aria-label="${esc(m.name)}: ${verdictOf(S.score)[0]}, ${S.score} out of 10">${S.score}</div>`,iconSize:[26,26],iconAnchor:[13,13]})});
+    mk.on("click",()=>{if(!state.setting)selectSpot(m.id,true)});mk.addTo(LPINS)});
+  L.marker([origin.lat,origin.lon],{interactive:false,keyboard:false,icon:L.divIcon({className:"",html:'<div class="lme"></div>',iconSize:[14,14],iconAnchor:[7,7]})}).addTo(LPINS);
+  const key=state.area+(state.area==="Near"?origin.lat.toFixed(2)+origin.lon.toFixed(2):"");
+  if(key!==lastFit){lastFit=key;
+    if(state.area==="All"||!rows.length)LM.fitBounds([[-43.8,113],[-10.5,153.8]]);
+    else{const pts=rows.map(r=>[r.m.lat,r.m.lon]);if(state.area==="Near")pts.push([origin.lat,origin.lon]);LM.fitBounds(pts,{padding:[34,34],maxZoom:12})}}
+  drawTowns();
+}
 function renderMap(){
+  if(leafletMap()){renderLeaflet(rowsFor());return}
   const rows=rowsFor(),svg=$("map"),bw=svg.clientWidth||360,bh=svg.clientHeight||600;
   let x,y,w,h;const O=SAT.overview;
   if(state.area==="All"||!rows.length){x=O.x;y=O.y;w=O.w;h=O.h}
