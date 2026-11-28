@@ -100,6 +100,10 @@ button{font:inherit;color:inherit}
 .shead::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,18,26,0) 30%,rgba(6,18,26,.92) 100%)}
 .shead .in{position:relative;z-index:1;padding:16px;display:flex;flex-direction:column;gap:6px}
 .shead h2{font-size:1.7rem}
+.shead h2 a{color:inherit;text-decoration:none}
+.dirs{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
+.dirs a{display:inline-flex;align-items:center;gap:6px;border-radius:999px;padding:8px 14px;font-weight:700;font-size:.88rem;text-decoration:none;background:var(--accent);color:var(--accent-ink)}
+.dirs a.alt{background:rgba(6,18,26,.75);color:var(--fg);border:1px solid var(--line)}
 .tags{display:flex;flex-wrap:wrap;gap:6px}
 .tag{font-size:.74rem;font-weight:700;border-radius:999px;padding:3px 9px;background:rgba(6,18,26,.75);border:1px solid currentColor}
 .tag.open{color:var(--good)} .tag.partial{color:var(--okay)} .tag.check{color:var(--epic)} .tag.rough{color:var(--bad)}
@@ -446,6 +450,7 @@ function selectSpot(id,scroll){state.sel=id;if(state.view==="map")renderMap();re
 function renderSheet(){
   const m=D_.meta.find(x=>x.id===state.sel);if(!m){$("sheet").innerHTML="";return}
   const S=daySummary(m,state.day),H=MODELS[m.id],s=D_.spots[m.id],i=S.start+1,h=H[i],v=verdictOf(S.score),d=distParts(m);
+  const ll=`${m.lat.toFixed(5)},${m.lon.toFixed(5)}`,apple=`https://maps.apple.com/?daddr=${ll}&dirflg=d&q=${encodeURIComponent(m.name)}`,google=`https://www.google.com/maps/dir/?api=1&destination=${ll}`;
   const statusTxt={open:"Spearing allowed",partial:"Closures nearby",check:"Check zoning first"}[m.status];
   const exp=exposure(s.sdir[i]??90,m.facing);
   const swc=h.Emix<0.6?"g":h.Emix<1.2?"y":"r",swd=h.Emix<0.6?"Small":h.Emix<1.2?"Moderate":"Big";
@@ -461,8 +466,8 @@ function renderSheet(){
     return `<article class="fish"><div class="ph">${f.img?`<img src="${esc(f.img)}" alt="${esc(f.name)}" loading="lazy">`:FISH_SVG}</div><div class="b"><div class="nm">${esc(f.name)}</div><div class="sci">${esc(f.sci)}</div><div class="like"><i style="background:${L[1]}"></i><span style="color:${L[1]}">${L[0]}</span></div>${f.eat?`<table class="eat"><tr><th>Eating</th><td><span class="stars" aria-label="${f.eat} out of 5">${"★".repeat(f.eat)}<span>${"★".repeat(5-f.eat)}</span></span> ${["","Poor","Fair","Good","Very good","Excellent"][f.eat]}</td></tr><tr><th>Flesh</th><td>${esc(f.flesh)}</td></tr><tr><th>Cook it</th><td>${esc(f.cook)}</td></tr></table>`:""}<div class="lim">${lim}</div><div class="tip">${esc(f.tip)}</div></div></article>`}).join("");
   $("sheet").innerHTML=`
   <div class="shead"><img src="${esc(SAT.spots[m.id].src)}" alt="Satellite view of ${esc(m.name)}"><div class="in">
-    <span class="label" style="color:#cfe0e4">${esc(m.area)} · ${esc(m.state)}</span><h2>${esc(m.name)}</h2>
-    <div class="tags"><span class="tag ${m.status}">${statusTxt}</span>${S.rough?'<span class="tag rough">Too rough</span>':""}<span class="tag" style="color:#cfe0e4">${d.txt} from ${esc(origin.name)} · ${d.drive}</span></div></div></div>
+    <span class="label" style="color:#cfe0e4">${esc(m.area)} · ${esc(m.state)}</span><h2><a href="${apple}" target="_blank" rel="noopener">${esc(m.name)}</a></h2>
+    <div class="tags"><span class="tag ${m.status}">${statusTxt}</span>${S.rough?'<span class="tag rough">Too rough</span>':""}<span class="tag" style="color:#cfe0e4">${d.txt} from ${esc(origin.name)} · ${d.drive}</span></div><div class="dirs"><a href="${apple}" target="_blank" rel="noopener">Directions in Apple Maps</a><a class="alt" href="${google}" target="_blank" rel="noopener">Google Maps</a></div></div></div>
   <div class="panel">
     <span class="label">${esc(dayLabel(state.day))} · best ${h12(S.start)} to ${h12(S.start+3)}</span>
     <div class="vrow"><span class="verdict" style="color:${S.rough?"var(--bad)":v[1]}">${S.rough?"Too rough":v[0]}</span><span class="big num">~${S.vis.toFixed(0)} m <small>vis · ${S.score}/10</small></span></div>
