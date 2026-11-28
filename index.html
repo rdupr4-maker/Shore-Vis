@@ -470,7 +470,8 @@ function drawTowns(){if(!LM)return;LTOWNS.clearLayers();const z=LM.getZoom();
   TOWNS.filter(t=>z>=6.5||t[3]).forEach(([n,la,lo])=>L.marker([la,lo],{interactive:false,keyboard:false,icon:L.divIcon({className:"",html:`<span class="ltown" style="position:absolute;right:16px;top:-8px">${esc(n)}</span>`,iconSize:[0,0]})}).addTo(LTOWNS))}
 function renderLeaflet(rows){
   LM.invalidateSize();LPINS.clearLayers();
-  rows.slice().sort((a,b)=>a.S.vis-b.S.vis).forEach(({m,S})=>{
+  const allRows=D_.meta.map(m=>({m,S:daySummary(m,state.day)}));
+  allRows.slice().sort((a,b)=>a.S.vis-b.S.vis).forEach(({m,S})=>{
     const mk=L.marker([m.lat,m.lon],{title:m.name,riseOnHover:true,zIndexOffset:state.sel===m.id?1000:Math.round(S.vis*10),
       icon:L.divIcon({className:"",html:`<div class="lpin${state.sel===m.id?" on":""}" style="background:${S.rough?"var(--bad)":colOf(S.score)}" aria-label="${esc(m.name)}: ${verdictOf(S.score)[0]}, ${S.score} out of 10">${S.score}</div>`,iconSize:[26,26],iconAnchor:[13,13]})});
     mk.on("click",()=>{if(!state.setting)selectSpot(m.id,true)});mk.addTo(LPINS)});
