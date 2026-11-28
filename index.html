@@ -8,7 +8,7 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Shore Vis">
-<meta name="description" content="Shore spearfishing visibility forecasts for SE Queensland and northern NSW.">
+<meta name="description" content="Shore spearfishing visibility forecasts for the whole Australian coast.">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icons/icon-192.png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
@@ -177,7 +177,7 @@ details.more ul{margin:0;padding-left:18px;display:flex;flex-direction:column;ga
 <div class="wrap">
   <div class="top">
     <div style="display:flex;flex-direction:column;gap:4px">
-      <span class="label">Shore spearfishing · SE QLD &amp; northern NSW</span>
+      <span class="label">Shore spearfishing · all of Australia</span>
       <h1>Shore Vis</h1>
     </div>
     <div class="stamp" id="stamp">Loading forecast…</div>
@@ -193,7 +193,8 @@ details.more ul{margin:0;padding-left:18px;display:flex;flex-direction:column;ga
   </div>
 
   <div class="seg" role="group" aria-label="View"><button id="vMap" aria-pressed="true">Map</button><button id="vList" aria-pressed="false">All spots</button></div>
-  <div class="chips" id="areas" aria-label="Zoom to area"></div>
+  <div class="chips" id="areas" aria-label="Zoom to state"></div>
+  <div class="chips" id="subareas" aria-label="Zoom to area" hidden></div>
 
   <div id="mapview">
     <div class="mapbox" id="mapbox">
@@ -220,16 +221,17 @@ details.more ul{margin:0;padding-left:18px;display:flex;flex-direction:column;ga
     <summary>Spearfishing rules for beginners</summary>
     <div class="c">
       <ul>
-        <li><b>Snorkel only.</b> Spearfishing with scuba or hookah is illegal in QLD and NSW.</li>
-        <li><b>No spearing in green zones</b> (QLD marine parks) or <b>sanctuary zones</b> (NSW). Cape Byron, Julian Rocks and Broken Head are sanctuary zones.</li>
+        <li><b>Snorkel only.</b> Spearfishing with scuba or hookah is illegal or restricted in most states, so freedive.</li>
+        <li><b>No spearing in green zones</b> (QLD), <b>sanctuary zones</b> (NSW, SA, WA), <b>marine national parks and sanctuaries</b> (VIC) or <b>marine reserves</b> (TAS). Every state's fishing app shows these on a map.</li>
         <li><b>NSW beaches are closed to spearfishing</b> except the 20 m at each end, so dive from headlands. Rivers and creek mouths on the list are closed too.</li>
         <li><b>Cook Island</b>, off Fingal Head, is closed to spearfishing.</li>
-        <li><b>NSW needs a recreational fishing fee.</b> QLD saltwater needs no licence.</li>
-        <li><b>Never spear blue groper in NSW.</b> In QLD, Queensland groper, potato cod and barramundi cod are no-take.</li>
+        <li><b>Licences:</b> NSW and VIC need a recreational fishing licence, and WA needs one if you spear from a powered boat. QLD, SA and TAS (for scalefish by spear) need none for shore spearing, but check before you go.</li>
+        <li><b>Never spear blue groper in NSW or TAS</b>, or western blue groper in the SA gulfs. WA dhufish can't be speared from shore. In QLD, Queensland groper, potato cod and barramundi cod are no-take. Victoria bans spearing within 30 m of jetties and creek mouths.</li>
+        <li><b>Up north, crocodiles and stingers are real.</b> North of about Gladstone, and in the NT, wear a stinger suit in summer and stay away from creek mouths. The NT has no spots here for that reason.</li>
         <li>Measure fish from the tip of the snout to the end of the tail. If you're not sure it's legal size, don't shoot.</li>
         <li>Tow a float with a dive flag, dive with a buddy, and never hold your breath to your limit.</li>
       </ul>
-      <p class="muted" style="font-size:.85rem">Limits were checked on 28 Nov 2026 against <a href="https://www.qld.gov.au/recreation/activities/boating-fishing/rec-fishing/rules/limits-tidal" target="_blank" rel="noopener">QLD tidal limits</a> and <a href="https://www.dpi.nsw.gov.au/fishing/recreational/fishing-rules-and-regs/saltwater-bag-and-size-limits" target="_blank" rel="noopener">NSW saltwater limits</a>. Zones: <a href="https://parks.qld.gov.au/parks/moreton-bay/zoning" target="_blank" rel="noopener">Moreton Bay</a>, <a href="https://www.qld.gov.au/greatsandymarinepark" target="_blank" rel="noopener">Great Sandy</a>, <a href="https://www.dpi.nsw.gov.au/fishing/closures/spearfishing-closures" target="_blank" rel="noopener">NSW spearfishing closures</a>. The QLD Fishing and NSW FishSmart apps show zones on a map.</p>
+      <p class="muted" style="font-size:.85rem">Limits were checked on 28 Nov 2026 against <a href="https://www.qld.gov.au/recreation/activities/boating-fishing/rec-fishing/rules/limits-tidal" target="_blank" rel="noopener">QLD tidal limits</a> and <a href="https://www.dpi.nsw.gov.au/fishing/recreational/fishing-rules-and-regs/saltwater-bag-and-size-limits" target="_blank" rel="noopener">NSW saltwater limits</a>. Zones: <a href="https://parks.qld.gov.au/parks/moreton-bay/zoning" target="_blank" rel="noopener">Moreton Bay</a>, <a href="https://www.qld.gov.au/greatsandymarinepark" target="_blank" rel="noopener">Great Sandy</a>, <a href="https://www.dpi.nsw.gov.au/fishing/closures/spearfishing-closures" target="_blank" rel="noopener">NSW spearfishing closures</a>, <a href="https://vfa.vic.gov.au/recreational-fishing/recreational-fishing-guide/marine-fishing-equipment/using-equipment-in-marine-waters" target="_blank" rel="noopener">VIC spearfishing rules</a>, <a href="https://pir.sa.gov.au/recreational_fishing/rules/fishing-limits-quick-lookup" target="_blank" rel="noopener">SA limits</a>, <a href="https://fishing.tas.gov.au/recreational-fishing/rules/size-and-bag-limits" target="_blank" rel="noopener">TAS limits</a> and the <a href="https://www.dpird.wa.gov.au/individuals/recreational-fishing/recreational-fishing-rules/recreational-bag-and-size-limits" target="_blank" rel="noopener">WA guide</a>. Victorian limits for some species weren't available, so those say to check the VFA guide.</p>
     </div>
   </details>
 
@@ -242,10 +244,10 @@ details.more ul{margin:0;padding-left:18px;display:flex;flex-direction:column;ga
         <li><b>Wind</b>: onshore wind pushes dirty water in, offshore wind cleans it up.</li>
         <li><b>Rain</b> in the last 3 days washes dirty water out of rivers and creeks.</li>
         <li><b>Tide</b>: a high or incoming tide brings clean ocean water, which matters most near river mouths.</li>
-        <li><b>Water temperature</b> of 25 °C or more usually means clean East Australian Current water.</li>
+        <li><b>Water temperature</b> warmer than normal for that spot usually means clean offshore water has pushed in. Colder than normal often means green upwelling water.</li>
         <li><b>Too rough</b> means the swell or wind makes getting in and out off the rocks unsafe, whatever the visibility.</li>
       </ul>
-      <p class="muted" style="font-size:.85rem">It's a forecast model, not someone in the water, so trust your own eyes when you get there. Weather data comes live from <a href="https://open-meteo.com" target="_blank" rel="noopener">Open-Meteo</a> each time you open the app. Model tides are approximate, so check <a href="https://www.msq.qld.gov.au/tides" target="_blank" rel="noopener">MSQ tide tables</a> for exact times.</p>
+      <p class="muted" style="font-size:.85rem">It's a forecast model, not someone in the water, so trust your own eyes when you get there. Weather data comes live from <a href="https://open-meteo.com" target="_blank" rel="noopener">Open-Meteo</a> each time you open the app. Model tides are approximate, so check the <a href="http://www.bom.gov.au/australia/tides/" target="_blank" rel="noopener">BOM tide tables</a> for exact times. Times on each spot are local time there.</p>
     </div>
   </details>
 
@@ -275,17 +277,17 @@ $("legend").innerHTML=VERD.map(v=>`<div class="lg" style="background:${v[1]}"><b
 $("scale").innerHTML=BANDS.map(b=>`<div style="background:${colOf(b[0])}"><b>${b[0]}</b><br>${esc(b[2])}</div>`).join("");
 
 const state={day:null,area:"All",view:"map",sort:"vis",sel:null,setting:false};
-const ORIGINS=[["bne","Brisbane CBD",-27.4698,153.0251],["ips","Ipswich",-27.6145,152.76],["logan","Logan",-27.639,153.109],["redcliffe","Redcliffe",-27.23,153.11],["cleveland","Cleveland",-27.526,153.265],["maroochy","Maroochydore",-26.653,153.091],["caloundra","Caloundra",-26.80,153.13],["kawana","Kawana",-26.72,153.13],["nambour","Nambour",-26.627,152.959],["coolum","Coolum Beach",-26.53,153.09],["noosa","Noosa",-26.395,153.09],["surfers","Surfers Paradise",-28.0023,153.4145],["tweed","Tweed Heads",-28.176,153.541],["byron","Byron Bay",-28.6474,153.602],["lismore","Lismore",-28.813,153.277],["yamba","Yamba",-29.437,153.359]];
-const TOWNS=[["Noosa",-26.395,153.07],["Maroochydore",-26.653,153.07],["Caloundra",-26.80,153.11],["Brisbane",-27.4698,153.0251],["Gold Coast",-28.0023,153.40],["Tweed Heads",-28.176,153.52],["Byron Bay",-28.6474,153.59],["Ballina",-28.866,153.55],["Evans Head",-29.117,153.41],["Yamba",-29.437,153.34]];
+const ORIGINS=[["bne","Brisbane CBD",-27.4698,153.0251],["ips","Ipswich",-27.6145,152.76],["logan","Logan",-27.639,153.109],["redcliffe","Redcliffe",-27.23,153.11],["cleveland","Cleveland",-27.526,153.265],["maroochy","Maroochydore",-26.653,153.091],["caloundra","Caloundra",-26.80,153.13],["kawana","Kawana",-26.72,153.13],["nambour","Nambour",-26.627,152.959],["coolum","Coolum Beach",-26.53,153.09],["noosa","Noosa",-26.395,153.09],["surfers","Surfers Paradise",-28.0023,153.4145],["tweed","Tweed Heads",-28.176,153.541],["byron","Byron Bay",-28.6474,153.602],["lismore","Lismore",-28.813,153.277],["yamba","Yamba",-29.437,153.359],["townsville","Townsville",-19.259,146.817],["rocky","Rockhampton",-23.378,150.51],["coffs","Coffs Harbour",-30.296,153.114],["newcastle","Newcastle",-32.927,151.776],["sydney","Sydney CBD",-33.869,151.209],["wollongong","Wollongong",-34.425,150.893],["canberra","Canberra",-35.281,149.13],["melbourne","Melbourne CBD",-37.814,144.963],["geelong","Geelong",-38.149,144.36],["hobart","Hobart",-42.882,147.327],["launceston","Launceston",-41.437,147.139],["adelaide","Adelaide",-34.929,138.601],["perth","Perth",-31.952,115.861],["bunbury","Bunbury",-33.327,115.641],["albanyt","Albany",-35.023,117.884]];
+const TOWNS=[["Noosa",-26.395,153.07],["Maroochydore",-26.653,153.07],["Caloundra",-26.80,153.11],["Brisbane",-27.4698,153.0251,1],["Gold Coast",-28.0023,153.40],["Tweed Heads",-28.176,153.52],["Byron Bay",-28.6474,153.59],["Ballina",-28.866,153.55],["Evans Head",-29.117,153.41],["Yamba",-29.437,153.34],["Townsville",-19.259,146.80,1],["Agnes Water",-24.21,151.88],["Coffs Harbour",-30.296,153.10],["Port Macquarie",-31.43,152.90],["Newcastle",-32.927,151.76],["Sydney",-33.869,151.209,1],["Wollongong",-34.425,150.88],["Batemans Bay",-35.71,150.17],["Eden",-37.064,149.90],["Melbourne",-37.814,144.963,1],["Geelong",-38.149,144.36],["Portland",-38.34,141.60],["Hobart",-42.882,147.327,1],["Launceston",-41.437,147.139],["Adelaide",-34.929,138.601,1],["Victor Harbor",-35.55,138.62],["Perth",-31.952,115.861,1],["Margaret River",-33.955,115.075],["Albany",-35.023,117.884],["Esperance",-33.86,121.89],["Kalbarri",-27.71,114.17],["Exmouth",-21.93,114.13],["Darwin",-12.46,130.84,1]];
 let origin={id:"maroochy",name:"Maroochydore",lat:-26.653,lon:153.091};
 let gpsOn=true;try{gpsOn=localStorage.getItem("sv-gps")!=="off"}catch(e){}
 try{const o=JSON.parse(localStorage.getItem("sv-origin")||"null");if(o&&isFinite(o.lat)&&isFinite(o.lon))origin={id:String(o.id),name:String(o.name),lat:+o.lat,lon:+o.lon}}catch(e){}
 try{const v=localStorage.getItem("sv-view");if(v==="list"||v==="map")state.view=v;const so=localStorage.getItem("sv-sort");if(so==="near"||so==="vis")state.sort=so;const a=localStorage.getItem("sv-area");if(a)state.area=a}catch(e){}
 const save=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
 function km(a,b,c,d){const R=6371,r=Math.PI/180,x=Math.sin((c-a)*r/2)**2+Math.cos(a*r)*Math.cos(c*r)*Math.sin((d-b)*r/2)**2;return 2*R*Math.asin(Math.sqrt(x))}
-const ISLAND={lookout:" + ferry from Cleveland",mudjimba:" + 600 m swim"};
+const ISLAND={lookout:" + ferry from Cleveland",mudjimba:" + 600 m swim",maggie:" + ferry from Townsville",rottnest:" + ferry from Fremantle",snelling:" + ferry from Cape Jervis"};
 function distParts(m){const k=km(origin.lat,origin.lon,m.lat,m.lon),road=k*1.3,mins=road/85*60;
-  return {k,txt:`${k<1?"<1":k.toFixed(0)} km away`,drive:`~${mins<60?Math.max(5,Math.round(mins/5)*5)+" min":(mins/60).toFixed(1)+" hr"} drive${ISLAND[m.id]||""}`}}
+  return {k,txt:`${k<1?"<1":k.toFixed(0)} km away`,drive:`~${mins<60?Math.max(5,Math.round(mins/5)*5)+" min":(mins/60).toFixed(1)+" hr"} drive${ISLAND[m.id]||(m.state==="TAS"&&origin.lat>-39.5?" + Bass Strait ferry":"")}`}}
 const MX=lon=>(lon+180)/360*256*4096, MY=lat=>{const s=Math.sin(lat*Math.PI/180);return (0.5-Math.log((1+s)/(1-s))/(4*Math.PI))*256*4096};
 const UNX=x=>x/(256*4096)*360-180, UNY=y=>{const n=Math.PI-2*Math.PI*y/(256*4096);return 180/Math.PI*Math.atan(Math.sinh(n))};
 
@@ -293,19 +295,20 @@ let D_,SAT,FISH,MODELS={};
 const LIVE_KEY="sv-forecast";
 async function getJSON(u,ms){const c=new AbortController();const t=setTimeout(()=>c.abort(),ms||20000);try{const r=await fetch(u,{signal:c.signal});if(!r.ok)throw new Error("HTTP "+r.status);return await r.json()}finally{clearTimeout(t)}}
 async function liveForecast(spots){
-  const common="timezone=Australia%2FBrisbane&past_days=3&forecast_days=7";
+  const common=`timezone=${spots.map(s=>encodeURIComponent(s.tz||"Australia/Brisbane")).join(",")}&past_days=3&forecast_days=7`;
   const wxU=`https://api.open-meteo.com/v1/forecast?${common}&latitude=${spots.map(s=>s.lat).join(",")}&longitude=${spots.map(s=>s.lon).join(",")}&hourly=wind_speed_10m,wind_direction_10m,wind_gusts_10m,precipitation,cloud_cover,temperature_2m&daily=sunrise,sunset&wind_speed_unit=kn`;
   const mU=`https://marine-api.open-meteo.com/v1/marine?${common}&latitude=${spots.map(s=>s.mlat).join(",")}&longitude=${spots.map(s=>s.mlon).join(",")}&hourly=wave_height,swell_wave_height,swell_wave_period,swell_wave_direction,wind_wave_height,sea_level_height_msl,sea_surface_temperature&cell_selection=sea`;
   let [wx,mar]=await Promise.all([getJSON(wxU),getJSON(mU)]);
   if(!Array.isArray(wx))wx=[wx];if(!Array.isArray(mar))mar=[mar];
-  const D={generated:new Date().toISOString(),time:wx[0].hourly.time,days:wx[0].daily.time.map((d,i)=>({date:d,sunrise:wx[0].daily.sunrise[i].slice(-5),sunset:wx[0].daily.sunset[i].slice(-5)})),spots:{},meta:spots,live:true};
-  spots.forEach((s,k)=>{const h=wx[k].hourly,m=mar[k].hourly;D.spots[s.id]={wind:h.wind_speed_10m,wdir:h.wind_direction_10m,gust:h.wind_gusts_10m,rain:h.precipitation,cloud:h.cloud_cover,air:h.temperature_2m,wave:m.wave_height,swell:m.swell_wave_height,per:m.swell_wave_period,sdir:m.swell_wave_direction,chop:m.wind_wave_height,tide:m.sea_level_height_msl,sst:m.sea_surface_temperature}});
+  const D={generated:new Date().toISOString(),spots:{},meta:spots,live:true};
+  spots.forEach((s,k)=>{const h=wx[k].hourly,m=mar[k].hourly,dl=wx[k].daily;D.spots[s.id]={time:h.time,days:dl.time.map((d,i)=>({date:d,sunrise:dl.sunrise[i].slice(-5),sunset:dl.sunset[i].slice(-5)})),wind:h.wind_speed_10m,wdir:h.wind_direction_10m,gust:h.wind_gusts_10m,rain:h.precipitation,cloud:h.cloud_cover,air:h.temperature_2m,wave:m.wave_height,swell:m.swell_wave_height,per:m.swell_wave_period,sdir:m.swell_wave_direction,chop:m.wind_wave_height,tide:m.sea_level_height_msl,sst:m.sea_surface_temperature}});
   return D;
 }
 Promise.all([getJSON("spots.json"),getJSON("sat/sat.json"),getJSON("fish/fish.json")]).then(async([spots,S,F])=>{
   SAT=S;FISH=F;let D=null,err=null;
   try{D=await liveForecast(spots);try{localStorage.setItem(LIVE_KEY,JSON.stringify(D))}catch(e){}}
-  catch(e){err=e;try{const c=JSON.parse(localStorage.getItem(LIVE_KEY)||"null");if(c){c.meta=spots;c.live=false;D=c}}catch(_){}}
+  catch(e){err=e;try{const c=await getJSON("forecast.json",8000);if(c&&c.spots&&spots.every(m=>c.spots[m.id]&&c.spots[m.id].time)){c.meta=spots;c.live=false;c.baked=true;D=c}}catch(_){}
+    if(!D)try{const c=JSON.parse(localStorage.getItem(LIVE_KEY)||"null");if(c&&spots.every(m=>c.spots[m.id]&&c.spots[m.id].time)){c.meta=spots;c.live=false;D=c}}catch(_){}}
   if(!D)throw err||new Error("no forecast");
   init(D);startGPS();
 }).catch(e=>{$("sheet").innerHTML=`<div class="err">The forecast didn't load (${esc(e.message)}). Check you have signal, then reopen the app.</div>`;$("stamp").textContent="No forecast loaded"});
@@ -316,12 +319,18 @@ function startGPS(){
    e=>{if(e.code===1){gpsOn=false;try{localStorage.setItem("sv-gps","off")}catch(_){}const sel=$("origin");if(sel&&sel.value==="gps")sel.value=ORIGINS.some(o=>o[0]===origin.id)?origin.id:"custom"}},
    {enableHighAccuracy:false,timeout:15000,maximumAge:300000});
 }
-function syncChips(){document.querySelectorAll("#areas .chip").forEach(x=>x.setAttribute("aria-pressed",x.dataset.a===state.area))}
+const LOCALTZ=(()=>{try{return Intl.DateTimeFormat().resolvedOptions().timeZone}catch(e){return ""}})();
+const STATES=["QLD","NSW","VIC","TAS","SA","WA"];
+const stOf=m=>m.state.split("/")[0];
+function syncChips(){if(!D_)return;const cur=state.area.startsWith("S:")?state.area.slice(2):(D_.meta.find(m=>m.area===state.area)||{state:""}).state.split("/")[0];
+  $("areas").innerHTML=["Near","All",...STATES].map(a=>{const v=STATES.includes(a)?"S:"+a:a,on=v===state.area||a===cur;return `<button class="chip" data-a="${v}" aria-pressed="${on}">${a==="All"?"All Australia":a==="Near"?"Near me":a}</button>`}).join("");
+  const sub=cur?[...new Set(D_.meta.filter(m=>stOf(m)===cur).map(m=>m.area))]:[];const sa=$("subareas");sa.hidden=!cur;
+  sa.innerHTML=cur?[`<button class="chip" data-a="S:${cur}" aria-pressed="${state.area==="S:"+cur}">All ${cur}</button>`,...sub.map(a=>`<button class="chip" data-a="${esc(a)}" aria-pressed="${a===state.area}">${esc(a)}</button>`)].join(""):"";}
 
 function exposure(sdir,facing){const d=angDiff(sdir,facing);return d<=60?1:d>=150?0.15:1-0.85*(d-60)/90}
 function energy(s,i,m){const sw=s.swell[i]??s.wave[i]??0,T=Math.max(s.per[i]??7,4),ch=s.chop[i]??0;return (sw*exposure(s.sdir[i]??90,m.facing)+ch*0.7)*Math.sqrt(T/8)}
 function model(D,m){
-  const s=D.spots[m.id],n=D.time.length,out=new Array(n);
+  const s=D.spots[m.id],n=s.time.length,out=new Array(n);
   const E=[...Array(n)].map((_,i)=>energy(s,i,m));
   const on=[...Array(n)].map((_,i)=>(s.wind[i]??0)*Math.cos(angDiff(s.wdir[i]??0,m.facing)*Math.PI/180));
   for(let i=0;i<n;i++){
@@ -337,7 +346,7 @@ function model(D,m){
     const t0=s.tide[i]??0,lvl=hi>lo?clamp((t0-(hi+lo)/2)/((hi-lo)/2),-1,1):0;
     const tr=Math.sign((s.tide[Math.min(n-1,i+1)]??t0)-(s.tide[Math.max(0,i-1)]??t0));
     const fTide=1+m.river*(0.15*lvl+0.1*tr);
-    const sst=s.sst[i]??23,fSst=sst>=25?1.08:sst>=23?1:sst>=21?0.93:0.85;
+    const sst=(s.sst[i]??(m.sst0||23))-((m.sst0||23)-23),fSst=sst>=25?1.08:sst>=23?1:sst>=21?0.93:0.85;
     const vis=clamp(m.base*fSwell*fWind*fRain*fTide*fSst,0.3,25);
     const rough=Emix>1.6||(s.wind[i]??0)>25||(s.gust[i]??0)>34;
     out[i]={vis,E:E[i],Emix,on:on[i],on12,R,lvl,tr,rough};
@@ -345,17 +354,17 @@ function model(D,m){
   return out;
 }
 const hm=t=>{const [h,mm]=t.split(":").map(Number);return h+mm/60};
-const hh=i=>D_.time[i].slice(11,16);
-const h12=i=>{const h=+D_.time[i].slice(11,13);return (h%12||12)+(h<12?"am":"pm")};
+const hh=t=>t?t.slice(11,16):"";
+const h12=t=>{if(!t)return"";const h=+t.slice(11,13);return (h%12||12)+(h<12?"am":"pm")};
 function daySummary(m,date){
-  const D=D_,H=MODELS[m.id],day=D.days.find(d=>d.date===date);const sr=Math.ceil(hm(day.sunrise)),ss=Math.floor(hm(day.sunset));
-  const idx=[];D.time.forEach((t,i)=>{if(t.startsWith(date)){const h=+t.slice(11,13);if(h>=sr&&h<ss)idx.push(i)}});
+  const D=D_,H=MODELS[m.id],sp=D.spots[m.id],TT=sp.time,day=sp.days.find(d=>d.date===date)||sp.days[sp.days.length-1];date=day.date;const sr=Math.ceil(hm(day.sunrise)),ss=Math.floor(hm(day.sunset));
+  const idx=[];TT.forEach((t,i)=>{if(t.startsWith(date)){const h=+t.slice(11,13);if(h>=sr&&h<ss)idx.push(i)}});
   let best=null;
   for(let k=0;k+2<idx.length;k++){const v=(H[idx[k]].vis+H[idx[k+1]].vis+H[idx[k+2]].vis)/3;const rough=H[idx[k]].rough&&H[idx[k+1]].rough;
     const key=v-(rough?100:0);if(!best||key>best.key)best={key,v,start:idx[k],rough}}
-  const all=D.time.map((t,i)=>i).filter(i=>D.time[i].startsWith(date));
+  const all=TT.map((t,i)=>i).filter(i=>TT[i].startsWith(date));
   const tides=[];const T=D.spots[m.id].tide;for(const i of all){const a=T[i-1],b=T[i],c=T[i+1];if(a==null||c==null||b==null)continue;if(b>a&&b>=c)tides.push(["High",i]);if(b<a&&b<=c)tides.push(["Low",i])}
-  return {score:scoreOf(best.v),vis:best.v,start:best.start,rough:best.rough,idx,tides};
+  return {score:scoreOf(best.v),vis:best.v,start:best.start,rough:best.rough,idx,tides,t:TT};
 }
 function why(m,S){
   const s=D_.spots[m.id],i=S.start+1,h=MODELS[m.id][i],p=[];
@@ -370,16 +379,17 @@ function why(m,S){
 
 function init(D){
   D_=D;D.meta.forEach(m=>MODELS[m.id]=model(D,m));
-  const today=new Intl.DateTimeFormat("en-CA",{timeZone:"Australia/Brisbane"}).format(new Date());
-  state.dates=D.days.map(d=>d.date).filter(d=>d>=today).slice(0,7);
-  if(!state.dates.length)state.dates=[D.days[D.days.length-1].date];
+  const today=new Intl.DateTimeFormat("en-CA").format(new Date());
+  const DD=D.spots[D.meta[0].id].days;
+  state.dates=DD.map(d=>d.date).filter(d=>d>=today).slice(0,7);
+  if(!state.dates.length)state.dates=[DD[DD.length-1].date];
   state.day=state.dates[0];state.today=today;
   const gen=new Date(D.generated),ageH=(Date.now()-gen)/36e5,st=$("stamp");
-  st.textContent=(D.live?"Live forecast · ":"Offline, last forecast · ")+gen.toLocaleString("en-AU",{timeZone:"Australia/Brisbane",weekday:"short",hour:"numeric",minute:"2-digit"});
+  st.textContent=(D.live?"Live forecast · ":D.baked?"Forecast updated ":"Offline, last forecast · ")+gen.toLocaleString("en-AU",{weekday:"short",hour:"numeric",minute:"2-digit"});
   if(ageH>36){st.classList.add("stale");st.textContent+=" · over a day old"}
-  const areas=["Near","All",...new Set(D.meta.map(m=>m.area))];if(!areas.includes(state.area))state.area="All";
-  $("areas").innerHTML=areas.map(a=>`<button class="chip" data-a="${esc(a)}" aria-pressed="${a===state.area}">${a==="All"?"Whole coast":a==="Near"?"Near me":esc(a)}</button>`).join("");
-  $("areas").onclick=e=>{const b=e.target.closest(".chip");if(!b)return;state.area=b.dataset.a;save("sv-area",state.area);$("areas").querySelectorAll(".chip").forEach(x=>x.setAttribute("aria-pressed",x.dataset.a===state.area));render()};
+  const areas=["Near","All",...STATES.map(x=>"S:"+x),...new Set(D.meta.map(m=>m.area))];if(!areas.includes(state.area))state.area="All";
+  const pick=e=>{const b=e.target.closest(".chip");if(!b)return;state.area=b.dataset.a;save("sv-area",state.area);syncChips();render()};
+  $("areas").onclick=pick;$("subareas").onclick=pick;syncChips();
   $("days").onclick=e=>{const b=e.target.closest(".day");if(!b)return;state.day=b.dataset.d;render()};
   $("hero").onclick=()=>{if(state.heroId)selectSpot(state.heroId,true)};
   const sel=$("origin");
@@ -410,16 +420,16 @@ function setting(on){state.setting=on;const b=$("setpin");b.classList.toggle("on
   if(on)$("mapbox").scrollIntoView({behavior:"smooth",block:"center"})}
 
 function rowsFor(){const near=state.area==="Near"?D_.meta.map(m=>[m.id,km(origin.lat,origin.lon,m.lat,m.lon)]).sort((a,b)=>a[1]-b[1]).filter((x,i)=>i<4||x[1]<60).slice(0,8).map(x=>x[0]):null;
-  return D_.meta.filter(m=>state.area==="All"||(near?near.includes(m.id):m.area===state.area)).map(m=>({m,S:daySummary(m,state.day),d:distParts(m)}))}
+  return D_.meta.filter(m=>state.area==="All"||(near?near.includes(m.id):state.area.startsWith("S:")?stOf(m)===state.area.slice(2):m.area===state.area)).map(m=>({m,S:daySummary(m,state.day),d:distParts(m)}))}
 const rank=(a,b)=>(a.S.rough?1:0)-(b.S.rough?1:0)||b.S.vis-a.S.vis;
-const dayLabel=(d,long)=>d===state.today?(long?"today":"Today"):new Date(d+"T12:00:00+10:00").toLocaleDateString("en-AU",{weekday:long?"long":"short",timeZone:"Australia/Brisbane"});
+const dayLabel=(d,long)=>d===state.today?(long?"today":"Today"):new Date(d+"T12:00:00").toLocaleDateString("en-AU",{weekday:long?"long":"short"});
 
 function render(){
-  $("days").innerHTML=state.dates.map(d=>{const best=Math.max(...D_.meta.map(m=>daySummary(m,d).score));const dt=new Date(d+"T12:00:00+10:00");const nm=dayLabel(d);
+  $("days").innerHTML=state.dates.map(d=>{const best=Math.max(...D_.meta.map(m=>daySummary(m,d).score));const dt=new Date(d+"T12:00:00");const nm=dayLabel(d);
     return `<button class="day" data-d="${d}" aria-pressed="${d===state.day}" aria-label="${nm}, best score ${best}"><span class="dn">${nm}</span><span class="dot" style="background:${colOf(best)}">${best}</span><span class="dd">${dt.getDate()}/${dt.getMonth()+1}</span></button>`}).join("");
-  const every=D_.meta.map(m=>({m,S:daySummary(m,state.day),d:distParts(m)}));const nearby=every.filter(r=>r.d.k<70);const pool=origin.id==="gps"&&nearby.length?nearby:every;const all=pool.sort(rank),top=all[0];state.heroNear=pool===nearby;
+  const every=D_.meta.map(m=>({m,S:daySummary(m,state.day),d:distParts(m)}));const nearby=every.filter(r=>r.d.k<(origin.id==="gps"?70:150));const pool=nearby.length?nearby:every;const all=pool.sort(rank),top=all[0];state.heroNear=pool===nearby;
   state.heroId=top.m.id;const v=verdictOf(top.S.score);
-  $("hero").innerHTML=`<img src="${esc(SAT.spots[top.m.id].src)}" alt=""><div class="in"><span class="label" style="color:#cfe0e4">Best spot ${state.heroNear?"near you ":""}${esc(dayLabel(state.day,true))}</span><span class="verdict" style="color:${top.S.rough?"var(--bad)":v[1]}">${top.S.rough?"Rough":v[0]}</span><span class="disp name">${esc(top.m.name)}</span><span class="meta">${top.S.score}/10 · ~${top.S.vis.toFixed(0)} m vis · ${h12(top.S.start)}–${h12(top.S.start+3)} · ${top.d.txt}</span><span class="cta">See this spot →</span></div>`;
+  $("hero").innerHTML=`<img src="${esc(SAT.spots[top.m.id].src)}" alt=""><div class="in"><span class="label" style="color:#cfe0e4">Best spot ${state.heroNear?(origin.id==="gps"?"near you ":"near "+esc(origin.name)+" "):"in Australia "}${esc(dayLabel(state.day,true))}</span><span class="verdict" style="color:${top.S.rough?"var(--bad)":v[1]}">${top.S.rough?"Rough":v[0]}</span><span class="disp name">${esc(top.m.name)}</span><span class="meta">${top.S.score}/10 · ~${top.S.vis.toFixed(0)} m vis · ${h12(top.S.t[top.S.start])}–${h12(top.S.t[top.S.start+3])} · ${top.d.txt}</span><span class="cta">See this spot →</span></div>`;
   const rows=rowsFor();
   $("mapview").hidden=state.view!=="map";$("listview").hidden=state.view!=="list";
   if(!state.sel||!rows.some(r=>r.m.id===state.sel))state.sel=(rows.slice().sort(rank)[0]||{m:{id:null}}).m.id;
@@ -432,19 +442,22 @@ function renderList(rows){
 }
 function renderMap(){
   const rows=rowsFor(),svg=$("map"),bw=svg.clientWidth||360,bh=svg.clientHeight||600;
-  let o=state.area!=="All"&&SAT.areas[state.area]?SAT.areas[state.area]:SAT.overview;
-  let x=o.x,y=o.y,w=o.w,h=o.h;
-  if(state.area==="Near"&&rows.length){const xs=rows.map(r=>MX(r.m.lon)).concat(MX(origin.lon)),ys=rows.map(r=>MY(r.m.lat)).concat(MY(origin.lat));x=Math.min(...xs)-150;y=Math.min(...ys)-150;w=Math.max(...xs)-x+150;h=Math.max(...ys)-y+150;
-    const ar=[...new Set(rows.map(r=>r.m.area))].map(a=>SAT.areas[a]).filter(Boolean);o={extra:ar}}
+  let x,y,w,h;const O=SAT.overview;
+  if(state.area==="All"||!rows.length){x=O.x;y=O.y;w=O.w;h=O.h}
+  else{const xs=rows.map(r=>MX(r.m.lon)),ys=rows.map(r=>MY(r.m.lat));if(state.area==="Near"){xs.push(MX(origin.lon));ys.push(MY(origin.lat))}
+    x=Math.min(...xs);y=Math.min(...ys);w=Math.max(...xs)-x;h=Math.max(...ys)-y;const pad=Math.max(150,0.12*Math.max(w,h));x-=pad;y-=pad;w+=2*pad;h+=2*pad}
   const A=bw/bh;if(w/h<A){const nw=h*A;x-=(nw-w)/2;w=nw}else{const nh=w/A;y-=(nh-h)/2;h=nh}
-  const k=w/bw,r=12*k;
+  const k=w/bw,r=(w>20000?8:12)*k;
   svg.setAttribute("viewBox",[x,y,w,h].join(" "));
+  const hit=o=>o.x<x+w&&o.x+o.w>x&&o.y<y+h&&o.y+o.h>y;
   const img=o=>`<image href="${esc(o.src)}" x="${o.x}" y="${o.y}" width="${o.w}" height="${o.h}" preserveAspectRatio="none"/>`;
-  let imgs=img(SAT.overview);if(o.extra)o.extra.forEach(a=>imgs+=img(a));else if(o!==SAT.overview)imgs+=img(o);
-  const towns=TOWNS.map(([n,la,lo])=>`<text class="townt" x="${MX(lo)-r*1.5}" y="${MY(la)}" font-size="${11*k}" text-anchor="end" dominant-baseline="central">${n}</text>`).join("");
+  let imgs=img(O);
+  if(w<60000)Object.values(SAT.states||{}).filter(hit).forEach(o=>imgs+=img(o));
+  if(w<9000)Object.values(SAT.areas).filter(hit).forEach(o=>imgs+=img(o));
+  const towns=TOWNS.filter(t=>(w<12000||t[3])&&hit({x:MX(t[2])-1,y:MY(t[1])-1,w:2,h:2})).map(([n,la,lo])=>`<text class="townt" x="${MX(lo)-r*1.5}" y="${MY(la)}" font-size="${11*k}" text-anchor="end" dominant-baseline="central">${n}</text>`).join("");
   const pins=rows.slice().sort((a,b)=>a.S.vis-b.S.vis).map(({m,S})=>{const cx=MX(m.lon),cy=MY(m.lat),on=state.sel===m.id;return `<g class="pin" data-id="${m.id}" tabindex="0" role="button" aria-label="${esc(m.name)}: ${verdictOf(S.score)[0]}, ${S.score} out of 10">${on?`<circle class="ring" cx="${cx}" cy="${cy}" r="${r*1.4}"/>`:""}<circle cx="${cx}" cy="${cy}" r="${r}" fill="${S.rough?"var(--bad)":colOf(S.score)}"/><text x="${cx}" y="${cy}" font-size="${r*1.2}">${S.score}</text></g>`}).join("");
   const me=`<g class="me"><circle cx="${MX(origin.lon)}" cy="${MY(origin.lat)}" r="${6*k}"/><text class="townt" x="${MX(origin.lon)+10*k}" y="${MY(origin.lat)}" font-size="${12*k}" dominant-baseline="central">You</text></g>`;
-  svg.innerHTML=`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="#031018"/>${imgs}${towns}${me}${pins}`;
+  svg.innerHTML=`<rect x="${x-w}" y="${y-h}" width="${3*w}" height="${3*h}" fill="#031018"/>${imgs}${towns}${me}${pins}`;
 }
 function selectSpot(id,scroll){state.sel=id;if(state.view==="map")renderMap();renderSheet();if(scroll)$("sheet").scrollIntoView({behavior:"smooth",block:"start"})}
 
@@ -458,19 +471,19 @@ function renderSheet(){
   const ws=Math.round(s.wind[i]??0),wdc=ws<6||h.on12<-4?"g":h.on12>8?"r":"y",wdd=ws<6?"Light":h.on12<-4?"Offshore (good)":h.on12>8?"Onshore (bad)":"Cross-shore";
   const rc=h.R<5?"g":h.R<20?"y":"r",rd=h.R<5?"Dry":h.R<20?"Some rain":"Wet";
   const sst=s.sst[i];
-  const tideTxt=S.tides.map(t=>`${t[0]} ${h12(t[1])}`).join(", ")||"–";
-  const bars=S.idx.map(j=>{const vv=H[j].vis;return `<div title="${hh(j)}: about ${vv.toFixed(0)} m" style="height:${Math.max(8,Math.min(100,vv/16*100))}%;background:${colOf(scoreOf(vv))};${H[j].rough?"opacity:.4":""}"></div>`}).join("");
+  const tideTxt=S.tides.map(t=>`${t[0]} ${h12(S.t[t[1]])}`).join(", ")||"–";
+  const bars=S.idx.map(j=>{const vv=H[j].vis;return `<div title="${hh(S.t[j])}: about ${vv.toFixed(0)} m" style="height:${Math.max(8,Math.min(100,vv/16*100))}%;background:${colOf(scoreOf(vv))};${H[j].rough?"opacity:.4":""}"></div>`}).join("");
   const week=state.dates.map(dd=>{const x=daySummary(m,dd);return `<button class="wk" data-d="${dd}" aria-pressed="${dd===state.day}" aria-label="Show ${dayLabel(dd)}" style="background:${colOf(x.score)}">${x.score}<small>${dayLabel(dd)}</small></button>`}).join("");
-  const st=m.state.includes("QLD")&&m.state.includes("NSW")?["qld","nsw"]:m.state==="NSW"?["nsw"]:["qld"];
+  const st=m.state.toLowerCase().split("/");
   const fish=(m.fish||[]).map(([id,l])=>{const f=FISH[id];if(!f)return"";const L=LIKE[l]||LIKE.s;
-    const lim=st.map(x=>`<div><span class="st">${x.toUpperCase()}</span> <span class="${f.protected===x?"no":""}">${esc(f[x])}</span></div>`).join("");
+    const lim=st.map(x=>`<div><span class="st">${x.toUpperCase()}</span> <span class="${f.protected===x?"no":""}">${esc(f[x]||"Check the official "+x.toUpperCase()+" rules")}</span></div>`).join("");
     return `<article class="fish"><div class="ph">${f.img?`<img src="${esc(f.img)}" alt="${esc(f.name)}" loading="lazy">`:FISH_SVG}</div><div class="b"><div class="nm">${esc(f.name)}</div><div class="sci">${esc(f.sci)}</div><div class="like"><i style="background:${L[1]}"></i><span style="color:${L[1]}">${L[0]}</span></div>${f.eat?`<table class="eat"><tr><th>Eating</th><td><span class="stars" aria-label="${f.eat} out of 5">${"★".repeat(f.eat)}<span>${"★".repeat(5-f.eat)}</span></span> ${["","Poor","Fair","Good","Very good","Excellent"][f.eat]}</td></tr><tr><th>Flesh</th><td>${esc(f.flesh)}</td></tr><tr><th>Cook it</th><td>${esc(f.cook)}</td></tr></table>`:""}<div class="lim">${lim}</div><div class="tip">${esc(f.tip)}</div></div></article>`}).join("");
   $("sheet").innerHTML=`
   <div class="shead"><img src="${esc(SAT.spots[m.id].src)}" alt="Satellite view of ${esc(m.name)}"><div class="in">
     <span class="label" style="color:#cfe0e4">${esc(m.area)} · ${esc(m.state)}</span><h2><a href="${apple}" target="_blank" rel="noopener">${esc(m.name)}</a></h2>
     <div class="tags"><span class="tag ${m.status}">${statusTxt}</span>${S.rough?'<span class="tag rough">Too rough</span>':""}<a class="tag maplink" href="${apple}" target="_blank" rel="noopener" style="color:#cfe0e4">📍 ${d.txt} from ${esc(origin.name)} · ${d.drive} ›</a></div><div class="dirs"><a href="${apple}" target="_blank" rel="noopener">Directions in Apple Maps</a><a class="alt" href="${google}" target="_blank" rel="noopener">Google Maps</a></div></div></div>
   <div class="panel">
-    <span class="label">${esc(dayLabel(state.day))} · best ${h12(S.start)} to ${h12(S.start+3)}</span>
+    <span class="label">${esc(dayLabel(state.day))} · best ${h12(S.t[S.start])} to ${h12(S.t[S.start+3])}${m.tz&&m.tz!==LOCALTZ?" local time":""}</span>
     <div class="vrow"><span class="verdict" style="color:${S.rough?"var(--bad)":v[1]}">${S.rough?"Too rough":v[0]}</span><span class="big num">~${S.vis.toFixed(0)} m <small>vis · ${S.score}/10</small></span></div>
     <p class="why">${esc(why(m,S))}</p>
     <div class="stats">
@@ -478,10 +491,10 @@ function renderSheet(){
       <div class="stat"><span class="label">Wind</span><span class="v ${wdc} num">${ws} kn</span><span class="d">${wdd} · from ${compass(s.wdir[i])} · gusts ${s.gust[i]==null?"–":Math.round(s.gust[i])}</span></div>
       <div class="stat"><span class="label">Rain, 3 days</span><span class="v ${rc} num">${h.R.toFixed(0)} mm</span><span class="d">${rd}</span></div>
       <div class="stat"><span class="label">Tide</span><span class="v num">${h.tr>0?"Rising":h.tr<0?"Falling":"Turning"}</span><span class="d">${tideTxt}</span></div>
-      <div class="stat"><span class="label">Water</span><span class="v num">${sst==null?"–":sst.toFixed(1)}°C</span><span class="d">${(sst??0)>=25?"Warm blue water":(sst??0)>=22?"Comfortable":"Cool, wear 5 mm"}</span></div>
+      <div class="stat"><span class="label">Water</span><span class="v num">${sst==null?"–":sst.toFixed(1)}°C</span><span class="d">${(sst??0)>=25?"Warm blue water":(sst??0)>=22?"Comfortable":(sst??0)>=17?"Cool, wear 5 mm":"Cold, wear 7 mm"}</span></div>
       <div class="stat"><span class="label">Good day</span><span class="v num">${m.base} m</span><span class="d">Typical best vis here</span></div>
     </div>
-    <div><span class="label">Visibility through the day</span><div class="hbars" style="margin-top:8px">${bars}</div><div class="hlab"><span>${h12(S.idx[0])}</span><span>${h12(S.idx[S.idx.length-1])}</span></div></div>
+    <div><span class="label">Visibility through the day</span><div class="hbars" style="margin-top:8px">${bars}</div><div class="hlab"><span>${h12(S.t[S.idx[0]])}</span><span>${h12(S.t[S.idx[S.idx.length-1]])}</span></div></div>
     <div><span class="label">Next 7 days · tap a day</span><div class="week" style="margin-top:8px">${week}</div></div>
   </div>
   <div class="panel">

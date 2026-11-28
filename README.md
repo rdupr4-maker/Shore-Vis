@@ -1,6 +1,6 @@
 # Shore Vis
 
-Shore spearfishing visibility forecasts for SE Queensland and northern NSW, as an installable web app.
+Shore spearfishing visibility forecasts for the whole Australian coast, as an installable web app.
 
 - Open the site in Safari, tap Share, then **Add to Home Screen**.
 - The app asks for your location when it opens and shows the best spots near you.

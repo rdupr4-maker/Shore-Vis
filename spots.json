@@ -62,7 +62,9 @@
     "coraltrout",
     "r"
    ]
-  ]
+  ],
+  "tz": "Australia/Brisbane",
+  "sst0": 23
  },
  {
   "id": "stumers",
@@ -115,7 +117,9 @@
     "trevally",
     "r"
    ]
-  ]
+  ],
+  "tz": "Australia/Brisbane",
+  "sst0": 23
  },
  {
   "id": "arkwright",
@@ -172,7 +176,9 @@
     "mackerel",
     "r"
    ]
-  ]
+  ],
+  "tz": "Australia/Brisbane",
+  "sst0": 23
  },
  {
   "id": "mudjimba",
@@ -229,7 +235,9 @@
     "parrotfish",
     "s"
    ]
-  ]
+  ],
+  "tz": "Australia/Brisbane",
+  "sst0": 23
  },
  {
   "id": "cartwright",
@@ -282,7 +290,9 @@
     "luderick",
     "s"
    ]
-  ]
+  ],
+  "tz": "Australia/Brisbane",
+  "sst0": 23
  },
  {
   "id": "moffat",
@@ -331,7 +341,9 @@
     "trevally",
     "r"
    ]
-  ]
+  ],
+  "tz": "Australia/Brisbane",
+  "sst0": 23
  },
  {
   "id": "lookout",
@@ -392,7 +404,9 @@
     "coraltrout",
     "r"
    ]
-  ]
+  ],
+  "tz": "Australia/Brisbane",
+  "sst0": 23
  },
  {
   "id": "seaway",
@@ -445,7 +459,9 @@
     "queenfish",
     "r"
    ]
-  ]
+  ],
+  "tz": "Australia/Brisbane",
+  "sst0": 23
  },
  {
   "id": "narrowneck",
@@ -490,7 +506,9 @@
     "mackerel",
     "r"
    ]
-  ]
+  ],
+  "tz": "Australia/Brisbane",
+  "sst0": 23
  },
  {
   "id": "burleigh",
@@ -539,7 +557,9 @@
     "tuskfish",
     "r"
    ]
-  ]
+  ],
+  "tz": "Australia/Brisbane",
+  "sst0": 23
  },
  {
   "id": "snapper",
@@ -557,7 +577,7 @@
   "depth": "2 to 10 m",
   "species": "Drummer, bream, trevally, tailor",
   "best": "Glassy days with tiny swell only. Very busy surf break, so dive outside surf hours. The Tweed River dirties it on the run-out.",
-  "rules": "The NSW\u2013QLD border runs across Point Danger. Spearfishing is closed in the Tweed River and its entrance. Spear only away from surfers, and tow a float and flag.",
+  "rules": "The NSW–QLD border runs across Point Danger. Spearfishing is closed in the Tweed River and its entrance. Spear only away from surfers, and tow a float and flag.",
   "status": "partial",
   "fish": [
    [
@@ -588,7 +608,9 @@
     "kingfish",
     "r"
    ]
-  ]
+  ],
+  "tz": "Australia/Brisbane",
+  "sst0": 23
  },
  {
   "id": "fingal",
@@ -641,7 +663,9 @@
     "tailor",
     "s"
    ]
-  ]
+  ],
+  "tz": "Australia/Sydney",
+  "sst0": 23
  },
  {
   "id": "cabarita",
@@ -690,7 +714,9 @@
     "groper",
     "r"
    ]
-  ]
+  ],
+  "tz": "Australia/Sydney",
+  "sst0": 23
  },
  {
   "id": "hastings",
@@ -735,7 +761,9 @@
     "trevally",
     "r"
    ]
-  ]
+  ],
+  "tz": "Australia/Sydney",
+  "sst0": 23
  },
  {
   "id": "lennox",
@@ -784,7 +812,9 @@
     "kingfish",
     "r"
    ]
-  ]
+  ],
+  "tz": "Australia/Sydney",
+  "sst0": 23
  },
  {
   "id": "flatrock",
@@ -825,7 +855,9 @@
     "groper",
     "r"
    ]
-  ]
+  ],
+  "tz": "Australia/Sydney",
+  "sst0": 23
  },
  {
   "id": "evans",
@@ -878,7 +910,9 @@
     "tailor",
     "s"
    ]
-  ]
+  ],
+  "tz": "Australia/Sydney",
+  "sst0": 23
  },
  {
   "id": "angourie",
@@ -925,6 +959,2205 @@
    ],
    [
     "groper",
+    "s"
+   ],
+   [
+    "mackerel",
+    "r"
+   ]
+  ],
+  "tz": "Australia/Sydney",
+  "sst0": 23
+ },
+ {
+  "id": "agnes",
+  "name": "Agnes Water headland",
+  "area": "Central & North QLD",
+  "state": "QLD",
+  "tz": "Australia/Brisbane",
+  "lat": -24.209,
+  "lon": 151.906,
+  "mlat": -24.181,
+  "mlon": 151.931,
+  "facing": 40,
+  "base": 11,
+  "river": 0.15,
+  "sst0": 25,
+  "entry": "Rock-hop off the headland at the south end of the main beach, or swim out from the beach on a calm day.",
+  "depth": "2 to 8 m reef and bommies",
+  "species": "Trevally, coral trout, sweetlip, mackerel",
+  "best": "Calm days with light S to SE wind. Very exposed to NE wind.",
+  "rules": "Inside the Great Barrier Reef Marine Park. Green zones are no-take and yellow zones limit spearing, so check the zoning map (GBRMPA Eye on the Reef or QLD Fishing app) before you go. Stingers from November to May, so wear a stinger suit.",
+  "status": "check",
+  "fish": [
+   [
+    "trevally",
+    "o"
+   ],
+   [
+    "sweetlip",
+    "o"
+   ],
+   [
+    "coraltrout",
+    "s"
+   ],
+   [
+    "parrotfish",
+    "s"
+   ],
+   [
+    "mackerel",
+    "s"
+   ],
+   [
+    "queenfish",
+    "r"
+   ]
+  ]
+ },
+ {
+  "id": "maggie",
+  "name": "Magnetic Island (Florence & Arthur Bays)",
+  "area": "Central & North QLD",
+  "state": "QLD",
+  "tz": "Australia/Brisbane",
+  "lat": -19.122,
+  "lon": 146.88,
+  "mlat": -19.099,
+  "mlon": 146.909,
+  "facing": 50,
+  "base": 8,
+  "river": 0.2,
+  "sst0": 27,
+  "entry": "Walk down to Florence or Arthur Bay and enter off the sand. Ferry from Townsville.",
+  "depth": "2 to 7 m fringing reef",
+  "species": "Coral trout, sweetlip, trevally, parrotfish",
+  "best": "Light winds, neap tides and no rain for a week. The water stays milky after strong SE trades.",
+  "rules": "Inside the Great Barrier Reef Marine Park. Green zones are no-take and yellow zones limit spearing, so check the zoning map (GBRMPA Eye on the Reef or QLD Fishing app) before you go. Parts of the island are green zones. Estuarine crocodiles live in this region and box jellyfish and irukandji are around from about November to May. Wear a full stinger suit and never dive near creek mouths.",
+  "status": "check",
+  "fish": [
+   [
+    "sweetlip",
+    "o"
+   ],
+   [
+    "parrotfish",
+    "o"
+   ],
+   [
+    "trevally",
+    "s"
+   ],
+   [
+    "coraltrout",
+    "s"
+   ],
+   [
+    "queenfish",
+    "s"
+   ],
+   [
+    "mackerel",
+    "r"
+   ]
+  ]
+ },
+ {
+  "id": "bowen",
+  "name": "Bowen (Horseshoe & Murray Bays)",
+  "area": "Central & North QLD",
+  "state": "QLD",
+  "tz": "Australia/Brisbane",
+  "lat": -19.983,
+  "lon": 148.258,
+  "mlat": -19.948,
+  "mlon": 148.265,
+  "facing": 10,
+  "base": 8,
+  "river": 0.2,
+  "sst0": 27,
+  "entry": "Enter off the sand at Horseshoe Bay or Murray Bay and swim out to the rocky points.",
+  "depth": "2 to 8 m reef",
+  "species": "Coral trout, sweetlip, trevally, queenfish",
+  "best": "North-facing, so it hides from the SE trades. Best on neap tides.",
+  "rules": "Inside the Great Barrier Reef Marine Park. Green zones are no-take and yellow zones limit spearing, so check the zoning map (GBRMPA Eye on the Reef or QLD Fishing app) before you go. Estuarine crocodiles live in this region and box jellyfish and irukandji are around from about November to May. Wear a full stinger suit and never dive near creek mouths.",
+  "status": "check",
+  "fish": [
+   [
+    "sweetlip",
+    "o"
+   ],
+   [
+    "trevally",
+    "o"
+   ],
+   [
+    "coraltrout",
+    "s"
+   ],
+   [
+    "queenfish",
+    "s"
+   ],
+   [
+    "parrotfish",
+    "s"
+   ],
+   [
+    "mackerel",
+    "r"
+   ]
+  ]
+ },
+ {
+  "id": "coffs",
+  "name": "Coffs Harbour (Charlesworth Bay)",
+  "area": "Coffs & Mid North Coast",
+  "state": "NSW",
+  "tz": "Australia/Sydney",
+  "lat": -30.264,
+  "lon": 153.145,
+  "mlat": -30.258,
+  "mlon": 153.186,
+  "facing": 80,
+  "base": 12,
+  "river": 0.25,
+  "sst0": 22,
+  "entry": "Enter off the sand at Charlesworth Bay and swim to the rocky edges either side.",
+  "depth": "3 to 12 m reef",
+  "species": "Luderick, drummer, bream, kingfish",
+  "best": "Calm seas and W to NW wind. Murky after rain from the creeks.",
+  "rules": "Inside Solitary Islands Marine Park. Many headlands, including Muttonbird Island, are sanctuary zones, so check the zoning map first. NSW: spearfishing is banned on ocean beaches (except the last 20 m at each end) and in most lagoons, river entrances and estuaries. Blue, brown and red groper can't be speared.",
+  "status": "check",
+  "fish": [
+   [
+    "luderick",
+    "o"
+   ],
+   [
+    "drummer",
+    "o"
+   ],
+   [
+    "bream",
+    "o"
+   ],
+   [
+    "tarwhine",
+    "s"
+   ],
+   [
+    "kingfish",
+    "s"
+   ],
+   [
+    "snapper",
+    "s"
+   ],
+   [
+    "tailor",
+    "s"
+   ],
+   [
+    "trevally",
+    "r"
+   ],
+   [
+    "groper",
+    "o"
+   ]
+  ]
+ },
+ {
+  "id": "swrocks",
+  "name": "South West Rocks (Little Bay)",
+  "area": "Coffs & Mid North Coast",
+  "state": "NSW",
+  "tz": "Australia/Sydney",
+  "lat": -30.886,
+  "lon": 153.082,
+  "mlat": -30.852,
+  "mlon": 153.096,
+  "facing": 20,
+  "base": 12,
+  "river": 0.2,
+  "sst0": 22,
+  "entry": "Park at Little Bay in Arakoon and enter off the sand or the rocks either side.",
+  "depth": "3 to 12 m boulders and reef",
+  "species": "Drummer, luderick, kingfish, snapper",
+  "best": "North-facing, so it's good in S to SE swell and southerly wind.",
+  "rules": "South West Rocks Creek is closed to spearing. NSW: spearfishing is banned on ocean beaches (except the last 20 m at each end) and in most lagoons, river entrances and estuaries. Blue, brown and red groper can't be speared.",
+  "status": "partial",
+  "fish": [
+   [
+    "drummer",
+    "o"
+   ],
+   [
+    "luderick",
+    "o"
+   ],
+   [
+    "bream",
+    "o"
+   ],
+   [
+    "kingfish",
+    "s"
+   ],
+   [
+    "snapper",
+    "s"
+   ],
+   [
+    "trevally",
+    "s"
+   ],
+   [
+    "tailor",
+    "s"
+   ],
+   [
+    "groper",
+    "o"
+   ]
+  ]
+ },
+ {
+  "id": "portmac",
+  "name": "Port Macquarie (Tacking Point)",
+  "area": "Coffs & Mid North Coast",
+  "state": "NSW",
+  "tz": "Australia/Sydney",
+  "lat": -31.476,
+  "lon": 152.938,
+  "mlat": -31.476,
+  "mlon": 152.98,
+  "facing": 90,
+  "base": 10,
+  "river": 0.25,
+  "sst0": 22,
+  "entry": "Rock-hop around Tacking Point from the lighthouse car park, or enter at Shelly Beach.",
+  "depth": "3 to 10 m reef",
+  "species": "Drummer, luderick, bream, snapper",
+  "best": "Small swell and W wind. Avoid after rain because the Hastings River stains the water.",
+  "rules": "The Hastings River entrance and Shelly Beach Lagoon are closed. NSW: spearfishing is banned on ocean beaches (except the last 20 m at each end) and in most lagoons, river entrances and estuaries. Blue, brown and red groper can't be speared.",
+  "status": "partial",
+  "fish": [
+   [
+    "drummer",
+    "o"
+   ],
+   [
+    "luderick",
+    "o"
+   ],
+   [
+    "bream",
+    "o"
+   ],
+   [
+    "snapper",
+    "s"
+   ],
+   [
+    "tailor",
+    "s"
+   ],
+   [
+    "kingfish",
+    "r"
+   ],
+   [
+    "groper",
+    "o"
+   ]
+  ]
+ },
+ {
+  "id": "forster",
+  "name": "Forster (Bennetts Head)",
+  "area": "Coffs & Mid North Coast",
+  "state": "NSW",
+  "tz": "Australia/Sydney",
+  "lat": -32.172,
+  "lon": 152.528,
+  "mlat": -32.16,
+  "mlon": 152.568,
+  "facing": 70,
+  "base": 11,
+  "river": 0.3,
+  "sst0": 21,
+  "entry": "Walk down from the Bennetts Head lookout and enter off the rocks on a calm day.",
+  "depth": "3 to 15 m reef and gutters",
+  "species": "Drummer, luderick, snapper, kingfish",
+  "best": "Light W wind and small swell.",
+  "rules": "Inside Port Stephens–Great Lakes Marine Park, so check sanctuary zones. Wallis Lake is closed. NSW: spearfishing is banned on ocean beaches (except the last 20 m at each end) and in most lagoons, river entrances and estuaries. Blue, brown and red groper can't be speared.",
+  "status": "check",
+  "fish": [
+   [
+    "drummer",
+    "o"
+   ],
+   [
+    "luderick",
+    "o"
+   ],
+   [
+    "bream",
+    "s"
+   ],
+   [
+    "snapper",
+    "s"
+   ],
+   [
+    "kingfish",
+    "s"
+   ],
+   [
+    "tailor",
+    "s"
+   ],
+   [
+    "groper",
+    "o"
+   ]
+  ]
+ },
+ {
+  "id": "boatharbour",
+  "name": "Boat Harbour (Port Stephens)",
+  "area": "Hunter & Central Coast",
+  "state": "NSW",
+  "tz": "Australia/Sydney",
+  "lat": -32.784,
+  "lon": 152.117,
+  "mlat": -32.766,
+  "mlon": 152.154,
+  "facing": 60,
+  "base": 10,
+  "river": 0.15,
+  "sst0": 21,
+  "entry": "Enter off the sand in the little cove at Boat Harbour and swim out to the reef edges.",
+  "depth": "2 to 10 m reef",
+  "species": "Drummer, luderick, bream, snapper",
+  "best": "Calm days with W to NW wind.",
+  "rules": "Inside Port Stephens–Great Lakes Marine Park. Fly Point and Halifax Park are sanctuary zones and Nelson Bay boat harbour is closed. NSW: spearfishing is banned on ocean beaches (except the last 20 m at each end) and in most lagoons, river entrances and estuaries. Blue, brown and red groper can't be speared.",
+  "status": "check",
+  "fish": [
+   [
+    "drummer",
+    "o"
+   ],
+   [
+    "luderick",
+    "o"
+   ],
+   [
+    "bream",
+    "o"
+   ],
+   [
+    "snapper",
+    "s"
+   ],
+   [
+    "kingfish",
+    "s"
+   ],
+   [
+    "tailor",
+    "s"
+   ],
+   [
+    "groper",
+    "o"
+   ]
+  ]
+ },
+ {
+  "id": "cathill",
+  "name": "Catherine Hill Bay",
+  "area": "Hunter & Central Coast",
+  "state": "NSW",
+  "tz": "Australia/Sydney",
+  "lat": -33.161,
+  "lon": 151.636,
+  "mlat": -33.167,
+  "mlon": 151.678,
+  "facing": 100,
+  "base": 10,
+  "river": 0.15,
+  "sst0": 21,
+  "entry": "Enter from the rocks at the south end near the old jetty, away from the beach.",
+  "depth": "3 to 12 m reef",
+  "species": "Drummer, luderick, snapper, kingfish",
+  "best": "Light W wind and swell under a metre.",
+  "rules": "Lake Macquarie is closed. NSW: spearfishing is banned on ocean beaches (except the last 20 m at each end) and in most lagoons, river entrances and estuaries. Blue, brown and red groper can't be speared.",
+  "status": "open",
+  "fish": [
+   [
+    "drummer",
+    "o"
+   ],
+   [
+    "luderick",
+    "o"
+   ],
+   [
+    "bream",
+    "s"
+   ],
+   [
+    "snapper",
+    "s"
+   ],
+   [
+    "kingfish",
+    "s"
+   ],
+   [
+    "tailor",
+    "s"
+   ],
+   [
+    "groper",
+    "o"
+   ]
+  ]
+ },
+ {
+  "id": "norah",
+  "name": "Norah Head",
+  "area": "Hunter & Central Coast",
+  "state": "NSW",
+  "tz": "Australia/Sydney",
+  "lat": -33.282,
+  "lon": 151.577,
+  "mlat": -33.27,
+  "mlon": 151.618,
+  "facing": 70,
+  "base": 10,
+  "river": 0.2,
+  "sst0": 21,
+  "entry": "Walk down from the lighthouse reserve and enter off the rocks in the bays either side.",
+  "depth": "3 to 12 m reef",
+  "species": "Drummer, luderick, snapper, bream",
+  "best": "Small swell and W wind.",
+  "rules": "Tuggerah Lake entrance is closed. NSW: spearfishing is banned on ocean beaches (except the last 20 m at each end) and in most lagoons, river entrances and estuaries. Blue, brown and red groper can't be speared.",
+  "status": "open",
+  "fish": [
+   [
+    "drummer",
+    "o"
+   ],
+   [
+    "luderick",
+    "o"
+   ],
+   [
+    "bream",
+    "s"
+   ],
+   [
+    "snapper",
+    "s"
+   ],
+   [
+    "kingfish",
+    "s"
+   ],
+   [
+    "tailor",
+    "s"
+   ],
+   [
+    "groper",
+    "o"
+   ]
+  ]
+ },
+ {
+  "id": "terrigal",
+  "name": "Terrigal (The Skillion)",
+  "area": "Hunter & Central Coast",
+  "state": "NSW",
+  "tz": "Australia/Sydney",
+  "lat": -33.449,
+  "lon": 151.449,
+  "mlat": -33.449,
+  "mlon": 151.492,
+  "facing": 90,
+  "base": 10,
+  "river": 0.2,
+  "sst0": 21,
+  "entry": "Enter at the Haven boat ramp side and swim out along the Skillion.",
+  "depth": "3 to 12 m reef",
+  "species": "Drummer, luderick, snapper, kingfish",
+  "best": "Calm days with NW wind.",
+  "rules": "Bouddi National Park to the south and Brisbane Water are closed. Busy boat ramp, so tow a float and flag. NSW: spearfishing is banned on ocean beaches (except the last 20 m at each end) and in most lagoons, river entrances and estuaries. Blue, brown and red groper can't be speared.",
+  "status": "partial",
+  "fish": [
+   [
+    "drummer",
+    "o"
+   ],
+   [
+    "luderick",
+    "o"
+   ],
+   [
+    "bream",
+    "s"
+   ],
+   [
+    "snapper",
+    "s"
+   ],
+   [
+    "kingfish",
+    "s"
+   ],
+   [
+    "groper",
+    "o"
+   ]
+  ]
+ },
+ {
+  "id": "whale",
+  "name": "Northern Beaches (Whale Beach headlands)",
+  "area": "Sydney",
+  "state": "NSW",
+  "tz": "Australia/Sydney",
+  "lat": -33.613,
+  "lon": 151.336,
+  "mlat": -33.613,
+  "mlon": 151.379,
+  "facing": 90,
+  "base": 10,
+  "river": 0.1,
+  "sst0": 21,
+  "entry": "Enter off the rock platforms at the ends of Whale Beach, never off the beach itself.",
+  "depth": "3 to 12 m reef",
+  "species": "Drummer, luderick, kingfish, snapper",
+  "best": "Swell under a metre and W wind.",
+  "rules": "Barrenjoey Head, Long Reef and Cabbage Tree Bay (Manly) are no-take aquatic reserves, and Narrabeen Lake and Sydney Harbour are closed. NSW: spearfishing is banned on ocean beaches (except the last 20 m at each end) and in most lagoons, river entrances and estuaries. Blue, brown and red groper can't be speared.",
+  "status": "check",
+  "fish": [
+   [
+    "drummer",
+    "o"
+   ],
+   [
+    "luderick",
+    "o"
+   ],
+   [
+    "bream",
+    "s"
+   ],
+   [
+    "kingfish",
+    "s"
+   ],
+   [
+    "snapper",
+    "s"
+   ],
+   [
+    "tailor",
+    "s"
+   ],
+   [
+    "groper",
+    "o"
+   ]
+  ]
+ },
+ {
+  "id": "kurnell",
+  "name": "Kurnell (The Steps)",
+  "area": "Sydney",
+  "state": "NSW",
+  "tz": "Australia/Sydney",
+  "lat": -34.006,
+  "lon": 151.226,
+  "mlat": -34.018,
+  "mlon": 151.267,
+  "facing": 110,
+  "base": 11,
+  "river": 0.1,
+  "sst0": 21,
+  "entry": "Walk into Kamay Botany Bay National Park and climb down The Steps to enter.",
+  "depth": "3 to 18 m reef and walls",
+  "species": "Drummer, luderick, kingfish, snapper",
+  "best": "Calm seas and W to NW wind. Dangerous in any big swell.",
+  "rules": "Cape Banks Aquatic Reserve on the north side of Botany Bay is no-take, and Port Hacking is closed. National park entry fees apply. NSW: spearfishing is banned on ocean beaches (except the last 20 m at each end) and in most lagoons, river entrances and estuaries. Blue, brown and red groper can't be speared.",
+  "status": "check",
+  "fish": [
+   [
+    "drummer",
+    "o"
+   ],
+   [
+    "luderick",
+    "o"
+   ],
+   [
+    "kingfish",
+    "s"
+   ],
+   [
+    "snapper",
+    "s"
+   ],
+   [
+    "bream",
+    "s"
+   ],
+   [
+    "trevally",
+    "s"
+   ],
+   [
+    "groper",
+    "o"
+   ]
+  ]
+ },
+ {
+  "id": "bass",
+  "name": "Bass Point (Shellharbour)",
+  "area": "Illawarra & South Coast",
+  "state": "NSW",
+  "tz": "Australia/Sydney",
+  "lat": -34.597,
+  "lon": 150.892,
+  "mlat": -34.625,
+  "mlon": 150.92,
+  "facing": 140,
+  "base": 12,
+  "river": 0.1,
+  "sst0": 20,
+  "entry": "Park in the Bass Point reserve and enter off the rocks on the side sheltered from the swell.",
+  "depth": "3 to 18 m reef",
+  "species": "Drummer, luderick, kingfish, snapper",
+  "best": "Works in most winds because you can pick a side. Clearest in W wind.",
+  "rules": "Bushrangers Bay on the north side is a no-take aquatic reserve, and Lake Illawarra and Minnamurra River are closed. NSW: spearfishing is banned on ocean beaches (except the last 20 m at each end) and in most lagoons, river entrances and estuaries. Blue, brown and red groper can't be speared.",
+  "status": "partial",
+  "fish": [
+   [
+    "drummer",
+    "o"
+   ],
+   [
+    "luderick",
+    "o"
+   ],
+   [
+    "kingfish",
+    "s"
+   ],
+   [
+    "snapper",
+    "s"
+   ],
+   [
+    "trevally",
+    "s"
+   ],
+   [
+    "bream",
+    "s"
+   ],
+   [
+    "groper",
+    "o"
+   ]
+  ]
+ },
+ {
+  "id": "kiama",
+  "name": "Kiama (Blowhole Point)",
+  "area": "Illawarra & South Coast",
+  "state": "NSW",
+  "tz": "Australia/Sydney",
+  "lat": -34.671,
+  "lon": 150.864,
+  "mlat": -34.677,
+  "mlon": 150.907,
+  "facing": 100,
+  "base": 10,
+  "river": 0.15,
+  "sst0": 20,
+  "entry": "Enter off the rocks beside the harbour on calm days.",
+  "depth": "3 to 12 m reef",
+  "species": "Drummer, luderick, snapper, kingfish",
+  "best": "Calm days with W wind.",
+  "rules": "Kiama harbour has busy boat traffic. Minnamurra River is closed. NSW: spearfishing is banned on ocean beaches (except the last 20 m at each end) and in most lagoons, river entrances and estuaries. Blue, brown and red groper can't be speared.",
+  "status": "open",
+  "fish": [
+   [
+    "drummer",
+    "o"
+   ],
+   [
+    "luderick",
+    "o"
+   ],
+   [
+    "snapper",
+    "s"
+   ],
+   [
+    "kingfish",
+    "s"
+   ],
+   [
+    "bream",
+    "s"
+   ],
+   [
+    "groper",
+    "o"
+   ]
+  ]
+ },
+ {
+  "id": "jervis",
+  "name": "Jervis Bay (Plantation Point)",
+  "area": "Illawarra & South Coast",
+  "state": "NSW",
+  "tz": "Australia/Sydney",
+  "lat": -35.069,
+  "lon": 150.693,
+  "mlat": -35.087,
+  "mlon": 150.731,
+  "facing": 120,
+  "base": 15,
+  "river": 0.05,
+  "sst0": 20,
+  "entry": "Enter off the rocks at Plantation Point reserve in Vincentia.",
+  "depth": "2 to 10 m reef and sand",
+  "species": "Snapper, kingfish, drummer, luderick",
+  "best": "Protected from most swell. Clearest in light winds.",
+  "rules": "Inside Jervis Bay Marine Park, which has many sanctuary zones. Booderee National Park waters on the south side are no-take. Check the zoning map first. NSW: spearfishing is banned on ocean beaches (except the last 20 m at each end) and in most lagoons, river entrances and estuaries. Blue, brown and red groper can't be speared.",
+  "status": "check",
+  "fish": [
+   [
+    "drummer",
+    "o"
+   ],
+   [
+    "luderick",
+    "o"
+   ],
+   [
+    "snapper",
+    "s"
+   ],
+   [
+    "kingfish",
+    "s"
+   ],
+   [
+    "flathead",
+    "s"
+   ],
+   [
+    "bream",
+    "s"
+   ],
+   [
+    "groper",
+    "o"
+   ]
+  ]
+ },
+ {
+  "id": "ulladulla",
+  "name": "Ulladulla (Warden Head)",
+  "area": "Illawarra & South Coast",
+  "state": "NSW",
+  "tz": "Australia/Sydney",
+  "lat": -35.372,
+  "lon": 150.489,
+  "mlat": -35.378,
+  "mlon": 150.533,
+  "facing": 100,
+  "base": 10,
+  "river": 0.15,
+  "sst0": 19,
+  "entry": "Walk out from the Warden Head lighthouse and enter off the rocks.",
+  "depth": "3 to 12 m reef",
+  "species": "Drummer, luderick, snapper, kingfish",
+  "best": "Small swell and W wind.",
+  "rules": "Conjola and Burrill Lakes are closed. NSW: spearfishing is banned on ocean beaches (except the last 20 m at each end) and in most lagoons, river entrances and estuaries. Blue, brown and red groper can't be speared.",
+  "status": "open",
+  "fish": [
+   [
+    "drummer",
+    "o"
+   ],
+   [
+    "luderick",
+    "o"
+   ],
+   [
+    "snapper",
+    "s"
+   ],
+   [
+    "kingfish",
+    "s"
+   ],
+   [
+    "bream",
+    "s"
+   ],
+   [
+    "groper",
+    "o"
+   ]
+  ]
+ },
+ {
+  "id": "guerilla",
+  "name": "Guerilla Bay (Batemans Bay)",
+  "area": "Illawarra & South Coast",
+  "state": "NSW",
+  "tz": "Australia/Sydney",
+  "lat": -35.823,
+  "lon": 150.222,
+  "mlat": -35.829,
+  "mlon": 150.266,
+  "facing": 100,
+  "base": 11,
+  "river": 0.1,
+  "sst0": 19,
+  "entry": "Enter off the sand in Guerilla Bay and swim to the rocky edges.",
+  "depth": "2 to 12 m reef",
+  "species": "Drummer, luderick, snapper, kingfish",
+  "best": "Calm days with W wind.",
+  "rules": "Inside Batemans Marine Park, which has sanctuary zones nearby. Check the zoning map first. NSW: spearfishing is banned on ocean beaches (except the last 20 m at each end) and in most lagoons, river entrances and estuaries. Blue, brown and red groper can't be speared.",
+  "status": "check",
+  "fish": [
+   [
+    "drummer",
+    "o"
+   ],
+   [
+    "luderick",
+    "o"
+   ],
+   [
+    "snapper",
+    "s"
+   ],
+   [
+    "kingfish",
+    "s"
+   ],
+   [
+    "bream",
+    "s"
+   ],
+   [
+    "groper",
+    "o"
+   ]
+  ]
+ },
+ {
+  "id": "mystery",
+  "name": "Mystery Bay (Narooma)",
+  "area": "Far South Coast NSW",
+  "state": "NSW",
+  "tz": "Australia/Sydney",
+  "lat": -36.302,
+  "lon": 150.137,
+  "mlat": -36.302,
+  "mlon": 150.182,
+  "facing": 90,
+  "base": 11,
+  "river": 0.1,
+  "sst0": 19,
+  "entry": "Enter off the sand at Mystery Bay campground and swim out to the rocks.",
+  "depth": "2 to 10 m reef",
+  "species": "Drummer, luderick, snapper, kingfish",
+  "best": "Calm days with W wind.",
+  "rules": "Inside Batemans Marine Park. Glasshouse Rocks and other spots nearby are sanctuary zones, and Wagonga River is closed. NSW: spearfishing is banned on ocean beaches (except the last 20 m at each end) and in most lagoons, river entrances and estuaries. Blue, brown and red groper can't be speared.",
+  "status": "check",
+  "fish": [
+   [
+    "drummer",
+    "o"
+   ],
+   [
+    "luderick",
+    "o"
+   ],
+   [
+    "snapper",
+    "s"
+   ],
+   [
+    "kingfish",
+    "s"
+   ],
+   [
+    "bream",
+    "s"
+   ],
+   [
+    "groper",
+    "o"
+   ]
+  ]
+ },
+ {
+  "id": "merimbula",
+  "name": "Merimbula (Short Point)",
+  "area": "Far South Coast NSW",
+  "state": "NSW",
+  "tz": "Australia/Sydney",
+  "lat": -36.884,
+  "lon": 149.926,
+  "mlat": -36.89,
+  "mlon": 149.97,
+  "facing": 100,
+  "base": 12,
+  "river": 0.1,
+  "sst0": 18,
+  "entry": "Enter off the rocks at Short Point, away from the wharf and the beach.",
+  "depth": "3 to 14 m reef",
+  "species": "Drummer, luderick, snapper, kingfish",
+  "best": "Calm days with W wind.",
+  "rules": "NSW: spearfishing is banned on ocean beaches (except the last 20 m at each end) and in most lagoons, river entrances and estuaries. Blue, brown and red groper can't be speared.",
+  "status": "open",
+  "fish": [
+   [
+    "drummer",
+    "o"
+   ],
+   [
+    "luderick",
+    "o"
+   ],
+   [
+    "snapper",
+    "s"
+   ],
+   [
+    "kingfish",
+    "s"
+   ],
+   [
+    "flathead",
+    "s"
+   ],
+   [
+    "groper",
+    "o"
+   ]
+  ]
+ },
+ {
+  "id": "eden",
+  "name": "Eden (Twofold Bay)",
+  "area": "Far South Coast NSW",
+  "state": "NSW",
+  "tz": "Australia/Sydney",
+  "lat": -37.068,
+  "lon": 149.913,
+  "mlat": -37.062,
+  "mlon": 149.957,
+  "facing": 80,
+  "base": 12,
+  "river": 0.1,
+  "sst0": 18,
+  "entry": "Enter off the rocks around Cocora Point or Lookout Point, away from the wharves.",
+  "depth": "3 to 15 m reef",
+  "species": "Drummer, luderick, snapper, kingfish",
+  "best": "Protected from S swell. Clearest in W wind. Cold, so wear 5 to 7 mm.",
+  "rules": "Wonboyn River to the south is closed. NSW: spearfishing is banned on ocean beaches (except the last 20 m at each end) and in most lagoons, river entrances and estuaries. Blue, brown and red groper can't be speared.",
+  "status": "open",
+  "fish": [
+   [
+    "drummer",
+    "o"
+   ],
+   [
+    "luderick",
+    "o"
+   ],
+   [
+    "snapper",
+    "s"
+   ],
+   [
+    "kingfish",
+    "s"
+   ],
+   [
+    "flathead",
+    "s"
+   ],
+   [
+    "groper",
+    "o"
+   ]
+  ]
+ },
+ {
+  "id": "lorne",
+  "name": "Lorne (Cumberland River reefs)",
+  "area": "Surf Coast & Otways",
+  "state": "VIC",
+  "tz": "Australia/Melbourne",
+  "lat": -38.556,
+  "lon": 143.958,
+  "mlat": -38.574,
+  "mlon": 143.998,
+  "facing": 120,
+  "base": 9,
+  "river": 0.15,
+  "sst0": 16,
+  "entry": "Pull over on the Great Ocean Road near Cumberland River and enter off the rocks.",
+  "depth": "2 to 10 m kelp reef",
+  "species": "Salmon, sweep, wrasse, snapper",
+  "best": "Calm days with N wind. Murky after rain.",
+  "rules": "Eagle Rock Marine Sanctuary at Aireys Inlet and Point Addis Marine National Park are off-limits. Victoria: no spearing in marine national parks or marine sanctuaries, within 30 m of a jetty or pier, or within 30 m of a creek or river mouth. Rock lobster can't be speared.",
+  "status": "partial",
+  "fish": [
+   [
+    "salmon",
+    "o"
+   ],
+   [
+    "sweep",
+    "o"
+   ],
+   [
+    "wrasse",
+    "o"
+   ],
+   [
+    "snapper",
+    "s"
+   ],
+   [
+    "kingfish",
+    "r"
+   ],
+   [
+    "flathead",
+    "s"
+   ]
+  ]
+ },
+ {
+  "id": "kennett",
+  "name": "Kennett River",
+  "area": "Surf Coast & Otways",
+  "state": "VIC",
+  "tz": "Australia/Melbourne",
+  "lat": -38.668,
+  "lon": 143.866,
+  "mlat": -38.696,
+  "mlon": 143.896,
+  "facing": 140,
+  "base": 9,
+  "river": 0.2,
+  "sst0": 16,
+  "entry": "Enter off the rocks either side of the Kennett River beach, away from the river mouth.",
+  "depth": "2 to 10 m kelp reef",
+  "species": "Salmon, sweep, wrasse, snapper",
+  "best": "Calm days with N wind.",
+  "rules": "Victoria: no spearing in marine national parks or marine sanctuaries, within 30 m of a jetty or pier, or within 30 m of a creek or river mouth. Rock lobster can't be speared.",
+  "status": "open",
+  "fish": [
+   [
+    "salmon",
+    "o"
+   ],
+   [
+    "sweep",
+    "o"
+   ],
+   [
+    "wrasse",
+    "o"
+   ],
+   [
+    "snapper",
+    "s"
+   ],
+   [
+    "flathead",
+    "s"
+   ]
+  ]
+ },
+ {
+  "id": "mtmartha",
+  "name": "Mount Martha (Birdrock Beach)",
+  "area": "Port Phillip & Mornington",
+  "state": "VIC",
+  "tz": "Australia/Melbourne",
+  "lat": -38.267,
+  "lon": 145.012,
+  "mlat": -38.261,
+  "mlon": 144.967,
+  "facing": 280,
+  "base": 6,
+  "river": 0.1,
+  "sst0": 17,
+  "entry": "Walk down to Birdrock Beach and swim out to the reef.",
+  "depth": "1 to 6 m reef and seagrass",
+  "species": "King George whiting, snapper, flathead, salmon",
+  "best": "Calm days with E wind. Port Phillip is shallow, so it clouds up fast in a westerly.",
+  "rules": "Ricketts Point Marine Sanctuary and Port Phillip Heads Marine National Park are off-limits. Victoria: no spearing in marine national parks or marine sanctuaries, within 30 m of a jetty or pier, or within 30 m of a creek or river mouth. Rock lobster can't be speared.",
+  "status": "partial",
+  "fish": [
+   [
+    "kgwhiting",
+    "o"
+   ],
+   [
+    "flathead",
+    "o"
+   ],
+   [
+    "snapper",
+    "s"
+   ],
+   [
+    "salmon",
+    "s"
+   ],
+   [
+    "kingfish",
+    "r"
+   ]
+  ]
+ },
+ {
+  "id": "blackrock",
+  "name": "Black Rock (Half Moon Bay)",
+  "area": "Port Phillip & Mornington",
+  "state": "VIC",
+  "tz": "Australia/Melbourne",
+  "lat": -37.973,
+  "lon": 145.011,
+  "mlat": -37.985,
+  "mlon": 144.968,
+  "facing": 250,
+  "base": 5,
+  "river": 0.15,
+  "sst0": 17,
+  "entry": "Enter off the sand in Half Moon Bay and swim out to the reef, staying 30 m from the jetty.",
+  "depth": "1 to 8 m reef",
+  "species": "Snapper, King George whiting, flathead, salmon",
+  "best": "Calm days with E wind.",
+  "rules": "Ricketts Point Marine Sanctuary is just south and is no-take. Victoria: no spearing in marine national parks or marine sanctuaries, within 30 m of a jetty or pier, or within 30 m of a creek or river mouth. Rock lobster can't be speared.",
+  "status": "partial",
+  "fish": [
+   [
+    "snapper",
+    "o"
+   ],
+   [
+    "kgwhiting",
+    "s"
+   ],
+   [
+    "flathead",
+    "o"
+   ],
+   [
+    "salmon",
+    "s"
+   ]
+  ]
+ },
+ {
+  "id": "schanck",
+  "name": "Cape Schanck back beaches",
+  "area": "Port Phillip & Mornington",
+  "state": "VIC",
+  "tz": "Australia/Melbourne",
+  "lat": -38.492,
+  "lon": 144.889,
+  "mlat": -38.526,
+  "mlon": 144.873,
+  "facing": 200,
+  "base": 9,
+  "river": 0.05,
+  "sst0": 16,
+  "entry": "Walk the boardwalk down from the lighthouse and enter off the rocks on very calm days only.",
+  "depth": "3 to 15 m reef",
+  "species": "Salmon, sweep, wrasse, snapper",
+  "best": "Only on rare flat days with N wind. Big swells and rips most of the year.",
+  "rules": "Mushroom Reef Marine Sanctuary at Flinders is off-limits. Victoria: no spearing in marine national parks or marine sanctuaries, within 30 m of a jetty or pier, or within 30 m of a creek or river mouth. Rock lobster can't be speared.",
+  "status": "partial",
+  "fish": [
+   [
+    "salmon",
+    "o"
+   ],
+   [
+    "sweep",
+    "o"
+   ],
+   [
+    "wrasse",
+    "o"
+   ],
+   [
+    "snapper",
+    "s"
+   ],
+   [
+    "kingfish",
+    "r"
+   ]
+  ]
+ },
+ {
+  "id": "phillip",
+  "name": "Phillip Island (Berrys Beach reef)",
+  "area": "Phillip Island",
+  "state": "VIC",
+  "tz": "Australia/Melbourne",
+  "lat": -38.497,
+  "lon": 145.185,
+  "mlat": -38.525,
+  "mlon": 145.155,
+  "facing": 220,
+  "base": 8,
+  "river": 0.05,
+  "sst0": 16,
+  "entry": "Walk down to Berrys Beach and enter off the rocks at the reef.",
+  "depth": "2 to 12 m reef",
+  "species": "Salmon, sweep, wrasse, snapper",
+  "best": "Calm days with NE wind.",
+  "rules": "Churchill Island and Bunurong are marine park areas that are off-limits. Victoria: no spearing in marine national parks or marine sanctuaries, within 30 m of a jetty or pier, or within 30 m of a creek or river mouth. Rock lobster can't be speared.",
+  "status": "open",
+  "fish": [
+   [
+    "salmon",
+    "o"
+   ],
+   [
+    "sweep",
+    "o"
+   ],
+   [
+    "wrasse",
+    "o"
+   ],
+   [
+    "snapper",
+    "s"
+   ],
+   [
+    "kgwhiting",
+    "s"
+   ]
+  ]
+ },
+ {
+  "id": "bridgewater",
+  "name": "Cape Bridgewater (Portland)",
+  "area": "Far West VIC",
+  "state": "VIC",
+  "tz": "Australia/Melbourne",
+  "lat": -38.373,
+  "lon": 141.404,
+  "mlat": -38.396,
+  "mlon": 141.439,
+  "facing": 130,
+  "base": 12,
+  "river": 0.05,
+  "sst0": 15,
+  "entry": "Enter off the rocks at the east end of Bridgewater Bay.",
+  "depth": "3 to 15 m reef",
+  "species": "Salmon, sweep, wrasse, snapper",
+  "best": "Calm days with NW wind. Cold upwelling water in summer.",
+  "rules": "Discovery Bay Marine National Park to the west is off-limits. Victoria: no spearing in marine national parks or marine sanctuaries, within 30 m of a jetty or pier, or within 30 m of a creek or river mouth. Rock lobster can't be speared.",
+  "status": "partial",
+  "fish": [
+   [
+    "salmon",
+    "o"
+   ],
+   [
+    "sweep",
+    "o"
+   ],
+   [
+    "wrasse",
+    "o"
+   ],
+   [
+    "snapper",
+    "s"
+   ],
+   [
+    "kingfish",
+    "r"
+   ]
+  ]
+ },
+ {
+  "id": "pirates",
+  "name": "Eaglehawk Neck (Pirates Bay)",
+  "area": "Hobart & Tasman",
+  "state": "TAS",
+  "tz": "Australia/Hobart",
+  "lat": -43.03,
+  "lon": 147.937,
+  "mlat": -43.024,
+  "mlon": 147.986,
+  "facing": 80,
+  "base": 15,
+  "river": 0.05,
+  "sst0": 14,
+  "entry": "Enter off the rocks at the Pirates Bay boat ramp or below the Doo Town cliffs.",
+  "depth": "3 to 20 m kelp reef",
+  "species": "Bastard trumpeter, wrasse, banded morwong, salmon",
+  "best": "Calm days with W wind. Very clear in winter.",
+  "rules": "Tasmania: no fishing in marine reserves and rock lobster can't be speared. Blue groper are no-take.",
+  "status": "open",
+  "fish": [
+   [
+    "trumpeter",
+    "o"
+   ],
+   [
+    "wrasse",
+    "o"
+   ],
+   [
+    "bandedmorwong",
+    "o"
+   ],
+   [
+    "salmon",
+    "s"
+   ],
+   [
+    "flathead",
+    "s"
+   ],
+   [
+    "kingfish",
+    "r"
+   ]
+  ]
+ },
+ {
+  "id": "fortescue",
+  "name": "Fortescue Bay",
+  "area": "Hobart & Tasman",
+  "state": "TAS",
+  "tz": "Australia/Hobart",
+  "lat": -43.137,
+  "lon": 147.962,
+  "mlat": -43.125,
+  "mlon": 148.008,
+  "facing": 70,
+  "base": 15,
+  "river": 0.05,
+  "sst0": 14,
+  "entry": "Drive the gravel road into Tasman National Park and enter off the rocks at the bay.",
+  "depth": "3 to 20 m kelp reef",
+  "species": "Bastard trumpeter, wrasse, banded morwong, salmon",
+  "best": "Sheltered from S swell. Clearest in W wind.",
+  "rules": "National park entry fees apply. Tasmania: no fishing in marine reserves and rock lobster can't be speared. Blue groper are no-take.",
+  "status": "open",
+  "fish": [
+   [
+    "trumpeter",
+    "o"
+   ],
+   [
+    "wrasse",
+    "o"
+   ],
+   [
+    "bandedmorwong",
+    "o"
+   ],
+   [
+    "salmon",
+    "s"
+   ],
+   [
+    "flathead",
+    "s"
+   ]
+  ]
+ },
+ {
+  "id": "blackmans",
+  "name": "Blackmans Bay (Hobart)",
+  "area": "Hobart & Tasman",
+  "state": "TAS",
+  "tz": "Australia/Hobart",
+  "lat": -43.009,
+  "lon": 147.33,
+  "mlat": -43.009,
+  "mlon": 147.379,
+  "facing": 90,
+  "base": 8,
+  "river": 0.25,
+  "sst0": 14,
+  "entry": "Enter off the rocks at the south end of Blackmans Bay beach.",
+  "depth": "2 to 10 m reef",
+  "species": "Wrasse, banded morwong, flathead, salmon",
+  "best": "Calm days with W wind. Murky after rain from the Derwent.",
+  "rules": "Tinderbox Marine Reserve just north is no-take. Sand flathead are closed in this south-east zone. Tasmania: no fishing in marine reserves and rock lobster can't be speared. Blue groper are no-take.",
+  "status": "partial",
+  "fish": [
+   [
+    "wrasse",
+    "o"
+   ],
+   [
+    "bandedmorwong",
+    "s"
+   ],
+   [
+    "salmon",
+    "s"
+   ],
+   [
+    "trumpeter",
+    "s"
+   ],
+   [
+    "flathead",
+    "r"
+   ]
+  ]
+ },
+ {
+  "id": "bicheno",
+  "name": "Bicheno (The Gulch)",
+  "area": "East Coast TAS",
+  "state": "TAS",
+  "tz": "Australia/Hobart",
+  "lat": -41.873,
+  "lon": 148.306,
+  "mlat": -41.873,
+  "mlon": 148.354,
+  "facing": 90,
+  "base": 15,
+  "river": 0.05,
+  "sst0": 15,
+  "entry": "Enter at the Gulch boat ramp and swim out along the rocks.",
+  "depth": "3 to 20 m granite reef",
+  "species": "Bastard trumpeter, wrasse, banded morwong, salmon",
+  "best": "Calm days with W wind.",
+  "rules": "Governor Island Marine Reserve off the Gulch is no-take. Tasmania: no fishing in marine reserves and rock lobster can't be speared. Blue groper are no-take.",
+  "status": "partial",
+  "fish": [
+   [
+    "trumpeter",
+    "o"
+   ],
+   [
+    "wrasse",
+    "o"
+   ],
+   [
+    "bandedmorwong",
+    "o"
+   ],
+   [
+    "salmon",
+    "s"
+   ],
+   [
+    "kingfish",
+    "r"
+   ]
+  ]
+ },
+ {
+  "id": "bayoffires",
+  "name": "Binalong Bay (Bay of Fires)",
+  "area": "East Coast TAS",
+  "state": "TAS",
+  "tz": "Australia/Hobart",
+  "lat": -41.251,
+  "lon": 148.312,
+  "mlat": -41.245,
+  "mlon": 148.359,
+  "facing": 80,
+  "base": 16,
+  "river": 0.05,
+  "sst0": 15,
+  "entry": "Enter off the orange granite rocks either side of Binalong Bay beach.",
+  "depth": "3 to 15 m granite reef",
+  "species": "Bastard trumpeter, wrasse, banded morwong, salmon",
+  "best": "Calm days with W wind. Some of the clearest water in Australia.",
+  "rules": "Tasmania: no fishing in marine reserves and rock lobster can't be speared. Blue groper are no-take.",
+  "status": "open",
+  "fish": [
+   [
+    "trumpeter",
+    "o"
+   ],
+   [
+    "wrasse",
+    "o"
+   ],
+   [
+    "bandedmorwong",
+    "o"
+   ],
+   [
+    "salmon",
+    "s"
+   ],
+   [
+    "flathead",
+    "s"
+   ]
+  ]
+ },
+ {
+  "id": "secondvalley",
+  "name": "Second Valley",
+  "area": "Fleurieu & Adelaide",
+  "state": "SA",
+  "tz": "Australia/Adelaide",
+  "lat": -35.512,
+  "lon": 138.216,
+  "mlat": -35.5,
+  "mlon": 138.174,
+  "facing": 290,
+  "base": 12,
+  "river": 0.05,
+  "sst0": 17,
+  "entry": "Walk round from the jetty car park and enter off the rocks, staying clear of the jetty.",
+  "depth": "2 to 12 m reef and caves",
+  "species": "King George whiting, sweep, harlequin, blue morwong",
+  "best": "Calm days with E wind.",
+  "rules": "Inside Encounter Marine Park, so check sanctuary zones. South Australia: sanctuary zones in marine parks are no-take. Western blue groper are protected in the gulfs.",
+  "status": "check",
+  "fish": [
+   [
+    "kgwhiting",
+    "o"
+   ],
+   [
+    "sweep",
+    "o"
+   ],
+   [
+    "wrasse",
+    "o"
+   ],
+   [
+    "harlequin",
+    "s"
+   ],
+   [
+    "bluemorwong",
+    "s"
+   ],
+   [
+    "salmon",
+    "s"
+   ],
+   [
+    "wbgroper",
+    "r"
+   ]
+  ]
+ },
+ {
+  "id": "victor",
+  "name": "Victor Harbor (The Bluff)",
+  "area": "Fleurieu & Adelaide",
+  "state": "SA",
+  "tz": "Australia/Adelaide",
+  "lat": -35.594,
+  "lon": 138.594,
+  "mlat": -35.63,
+  "mlon": 138.594,
+  "facing": 180,
+  "base": 9,
+  "river": 0.1,
+  "sst0": 16,
+  "entry": "Enter off the rocks at Petrel Cove or below The Bluff on calm days.",
+  "depth": "3 to 12 m reef",
+  "species": "Sweep, salmon, wrasse, King George whiting",
+  "best": "Calm days with N wind.",
+  "rules": "West Island sanctuary zone nearby is no-take, so check the Encounter Marine Park map. South Australia: sanctuary zones in marine parks are no-take. Western blue groper are protected in the gulfs.",
+  "status": "check",
+  "fish": [
+   [
+    "sweep",
+    "o"
+   ],
+   [
+    "salmon",
+    "o"
+   ],
+   [
+    "wrasse",
+    "o"
+   ],
+   [
+    "kgwhiting",
+    "s"
+   ],
+   [
+    "bluemorwong",
+    "s"
+   ],
+   [
+    "wbgroper",
+    "r"
+   ]
+  ]
+ },
+ {
+  "id": "edithburgh",
+  "name": "Edithburgh (Yorke Peninsula)",
+  "area": "Yorke Peninsula & KI",
+  "state": "SA",
+  "tz": "Australia/Adelaide",
+  "lat": -35.086,
+  "lon": 137.751,
+  "mlat": -35.086,
+  "mlon": 137.795,
+  "facing": 90,
+  "base": 9,
+  "river": 0.05,
+  "sst0": 17,
+  "entry": "Enter off the shore beside the jetty and swim out to the reef, staying clear of anglers.",
+  "depth": "2 to 8 m reef and seagrass",
+  "species": "King George whiting, sweep, wrasse, garfish",
+  "best": "Calm days with W wind.",
+  "rules": "Check the Lower Yorke Peninsula marine park zones before you go. South Australia: sanctuary zones in marine parks are no-take. Western blue groper are protected in the gulfs.",
+  "status": "check",
+  "fish": [
+   [
+    "kgwhiting",
+    "o"
+   ],
+   [
+    "sweep",
+    "o"
+   ],
+   [
+    "wrasse",
+    "s"
+   ],
+   [
+    "salmon",
+    "s"
+   ]
+  ]
+ },
+ {
+  "id": "snelling",
+  "name": "Kangaroo Island (Snelling Beach)",
+  "area": "Yorke Peninsula & KI",
+  "state": "SA",
+  "tz": "Australia/Adelaide",
+  "lat": -35.682,
+  "lon": 136.849,
+  "mlat": -35.646,
+  "mlon": 136.849,
+  "facing": 0,
+  "base": 15,
+  "river": 0.05,
+  "sst0": 17,
+  "entry": "Enter off the rocks at either end of Snelling Beach on the north coast. Car ferry from Cape Jervis.",
+  "depth": "3 to 15 m reef",
+  "species": "King George whiting, sweep, harlequin, blue morwong",
+  "best": "North-facing, so it's best in S wind.",
+  "rules": "Check the Western Kangaroo Island marine park zones. South Australia: sanctuary zones in marine parks are no-take. Western blue groper are protected in the gulfs.",
+  "status": "check",
+  "fish": [
+   [
+    "kgwhiting",
+    "o"
+   ],
+   [
+    "sweep",
+    "o"
+   ],
+   [
+    "harlequin",
+    "s"
+   ],
+   [
+    "bluemorwong",
+    "s"
+   ],
+   [
+    "wrasse",
+    "o"
+   ],
+   [
+    "samson",
+    "r"
+   ]
+  ]
+ },
+ {
+  "id": "mettams",
+  "name": "Mettams Pool (Trigg)",
+  "area": "Perth & Rottnest",
+  "state": "WA",
+  "tz": "Australia/Perth",
+  "lat": -31.869,
+  "lon": 115.751,
+  "mlat": -31.869,
+  "mlon": 115.709,
+  "facing": 270,
+  "base": 10,
+  "river": 0.05,
+  "sst0": 21,
+  "entry": "Walk down from West Coast Drive into Mettams Pool and swim out past the reef.",
+  "depth": "1 to 8 m limestone reef",
+  "species": "Herring, King George whiting, tailor, baldchin groper",
+  "best": "Mornings before the sea breeze. E wind is best.",
+  "rules": "Inside Marmion Marine Park, which has sanctuary zones. Check the zoning map. WA: dhufish can't be speared from shore, and demersal fish have a land-based mixed bag of 2 per person on the West Coast. Sanctuary zones in marine parks are no-take.",
+  "status": "check",
+  "fish": [
+   [
+    "herring",
+    "o"
+   ],
+   [
+    "kgwhiting",
+    "s"
+   ],
+   [
+    "tailor",
+    "s"
+   ],
+   [
+    "trevally",
+    "s"
+   ],
+   [
+    "baldchin",
+    "r"
+   ],
+   [
+    "wbgroper",
+    "r"
+   ]
+  ]
+ },
+ {
+  "id": "rottnest",
+  "name": "Rottnest Island (outside sanctuaries)",
+  "area": "Perth & Rottnest",
+  "state": "WA",
+  "tz": "Australia/Perth",
+  "lat": -32.02,
+  "lon": 115.495,
+  "mlat": -32.054,
+  "mlon": 115.48,
+  "facing": 200,
+  "base": 14,
+  "river": 0.0,
+  "sst0": 21,
+  "entry": "Ride or bus to the south-side bays and enter off the sand or rocks. Ferry from Fremantle or Hillarys.",
+  "depth": "2 to 12 m reef",
+  "species": "Herring, King George whiting, skippy, baldchin groper",
+  "best": "Mornings with E wind before the sea breeze.",
+  "rules": "Rottnest has several sanctuary zones, including bays on the south side, so check the island zoning map first. WA: dhufish can't be speared from shore, and demersal fish have a land-based mixed bag of 2 per person on the West Coast. Sanctuary zones in marine parks are no-take.",
+  "status": "check",
+  "fish": [
+   [
+    "herring",
+    "o"
+   ],
+   [
+    "trevally",
+    "o"
+   ],
+   [
+    "kgwhiting",
+    "s"
+   ],
+   [
+    "baldchin",
+    "s"
+   ],
+   [
+    "samson",
+    "r"
+   ],
+   [
+    "wbgroper",
+    "r"
+   ]
+  ]
+ },
+ {
+  "id": "peron",
+  "name": "Point Peron (Rockingham)",
+  "area": "Perth & Rottnest",
+  "state": "WA",
+  "tz": "Australia/Perth",
+  "lat": -32.271,
+  "lon": 115.69,
+  "mlat": -32.271,
+  "mlon": 115.647,
+  "facing": 270,
+  "base": 9,
+  "river": 0.05,
+  "sst0": 21,
+  "entry": "Enter off the sand in the coves at Point Peron and swim out to the limestone reefs.",
+  "depth": "1 to 6 m reef",
+  "species": "Herring, King George whiting, skippy, pink snapper",
+  "best": "Calm mornings with E wind.",
+  "rules": "Inside Shoalwater Islands Marine Park, so check sanctuary zones. Pink snapper are closed in Cockburn and Warnbro Sounds from 1 Aug to 31 Jan. WA: dhufish can't be speared from shore, and demersal fish have a land-based mixed bag of 2 per person on the West Coast. Sanctuary zones in marine parks are no-take.",
+  "status": "check",
+  "fish": [
+   [
+    "herring",
+    "o"
+   ],
+   [
+    "kgwhiting",
+    "s"
+   ],
+   [
+    "trevally",
+    "s"
+   ],
+   [
+    "snapper",
+    "r"
+   ]
+  ]
+ },
+ {
+  "id": "canal",
+  "name": "Yallingup (Canal Rocks)",
+  "area": "Capes (Margaret River)",
+  "state": "WA",
+  "tz": "Australia/Perth",
+  "lat": -33.673,
+  "lon": 114.997,
+  "mlat": -33.673,
+  "mlon": 114.954,
+  "facing": 270,
+  "base": 14,
+  "river": 0.05,
+  "sst0": 19,
+  "entry": "Enter in the sheltered channel at Canal Rocks on calm days.",
+  "depth": "2 to 12 m granite reef",
+  "species": "Herring, skippy, King George whiting, Samson fish",
+  "best": "Very calm days with E wind. Dangerous in any swell.",
+  "rules": "Inside Ngari Capes Marine Park, so check sanctuary zones. WA: dhufish can't be speared from shore, and demersal fish have a land-based mixed bag of 2 per person on the West Coast. Sanctuary zones in marine parks are no-take.",
+  "status": "check",
+  "fish": [
+   [
+    "herring",
+    "o"
+   ],
+   [
+    "trevally",
+    "o"
+   ],
+   [
+    "kgwhiting",
+    "s"
+   ],
+   [
+    "wbgroper",
+    "s"
+   ],
+   [
+    "samson",
+    "r"
+   ],
+   [
+    "kingfish",
+    "r"
+   ]
+  ]
+ },
+ {
+  "id": "bunker",
+  "name": "Bunker Bay (Cape Naturaliste)",
+  "area": "Capes (Margaret River)",
+  "state": "WA",
+  "tz": "Australia/Perth",
+  "lat": -33.538,
+  "lon": 115.03,
+  "mlat": -33.503,
+  "mlon": 115.038,
+  "facing": 10,
+  "base": 14,
+  "river": 0.05,
+  "sst0": 19,
+  "entry": "Enter off the sand at the east end and swim out to the reef.",
+  "depth": "2 to 10 m reef",
+  "species": "Herring, skippy, King George whiting, Samson fish",
+  "best": "North-facing, so it's sheltered from SW swell. Best in S wind.",
+  "rules": "Inside Ngari Capes Marine Park, so check sanctuary zones. WA: dhufish can't be speared from shore, and demersal fish have a land-based mixed bag of 2 per person on the West Coast. Sanctuary zones in marine parks are no-take.",
+  "status": "check",
+  "fish": [
+   [
+    "herring",
+    "o"
+   ],
+   [
+    "trevally",
+    "o"
+   ],
+   [
+    "kgwhiting",
+    "o"
+   ],
+   [
+    "samson",
+    "s"
+   ],
+   [
+    "wbgroper",
+    "s"
+   ],
+   [
+    "kingfish",
+    "r"
+   ]
+  ]
+ },
+ {
+  "id": "cosy",
+  "name": "Cosy Corner (Augusta)",
+  "area": "Capes (Margaret River)",
+  "state": "WA",
+  "tz": "Australia/Perth",
+  "lat": -34.27,
+  "lon": 115.032,
+  "mlat": -34.282,
+  "mlon": 114.991,
+  "facing": 250,
+  "base": 13,
+  "river": 0.05,
+  "sst0": 19,
+  "entry": "Enter off the sand behind the reef in the lagoon.",
+  "depth": "1 to 8 m reef",
+  "species": "Herring, skippy, King George whiting, western blue groper",
+  "best": "Calm days with E wind.",
+  "rules": "Inside Ngari Capes Marine Park, so check sanctuary zones. WA: dhufish can't be speared from shore, and demersal fish have a land-based mixed bag of 2 per person on the West Coast. Sanctuary zones in marine parks are no-take.",
+  "status": "check",
+  "fish": [
+   [
+    "herring",
+    "o"
+   ],
+   [
+    "trevally",
+    "o"
+   ],
+   [
+    "kgwhiting",
+    "s"
+   ],
+   [
+    "wbgroper",
+    "s"
+   ],
+   [
+    "samson",
+    "r"
+   ]
+  ]
+ },
+ {
+  "id": "albany",
+  "name": "Albany (Frenchman Bay)",
+  "area": "South Coast WA",
+  "state": "WA",
+  "tz": "Australia/Perth",
+  "lat": -35.087,
+  "lon": 117.948,
+  "mlat": -35.053,
+  "mlon": 117.963,
+  "facing": 20,
+  "base": 15,
+  "river": 0.05,
+  "sst0": 18,
+  "entry": "Enter off the sand at Frenchman Bay or Goode Beach and swim out to the granite.",
+  "depth": "2 to 15 m granite reef",
+  "species": "Skippy, herring, King George whiting, western blue groper",
+  "best": "North-facing, so it's sheltered from the big Southern Ocean swells.",
+  "rules": "WA: dhufish can't be speared from shore, and demersal fish have a land-based mixed bag of 2 per person on the West Coast. Sanctuary zones in marine parks are no-take.",
+  "status": "open",
+  "fish": [
+   [
+    "trevally",
+    "o"
+   ],
+   [
+    "herring",
+    "o"
+   ],
+   [
+    "kgwhiting",
+    "s"
+   ],
+   [
+    "wbgroper",
+    "s"
+   ],
+   [
+    "samson",
+    "s"
+   ],
+   [
+    "salmon",
+    "s"
+   ]
+  ]
+ },
+ {
+  "id": "esperance",
+  "name": "Esperance (Fourth Beach rocks)",
+  "area": "South Coast WA",
+  "state": "WA",
+  "tz": "Australia/Perth",
+  "lat": -33.877,
+  "lon": 121.838,
+  "mlat": -33.911,
+  "mlon": 121.823,
+  "facing": 200,
+  "base": 18,
+  "river": 0.0,
+  "sst0": 18,
+  "entry": "Enter off the granite at the ends of Fourth Beach on calm days.",
+  "depth": "2 to 15 m granite reef",
+  "species": "Skippy, herring, King George whiting, western blue groper",
+  "best": "Calm days with N wind. Often gin clear.",
+  "rules": "WA: dhufish can't be speared from shore, and demersal fish have a land-based mixed bag of 2 per person on the West Coast. Sanctuary zones in marine parks are no-take.",
+  "status": "open",
+  "fish": [
+   [
+    "trevally",
+    "o"
+   ],
+   [
+    "herring",
+    "o"
+   ],
+   [
+    "kgwhiting",
+    "s"
+   ],
+   [
+    "wbgroper",
+    "s"
+   ],
+   [
+    "samson",
+    "r"
+   ],
+   [
+    "salmon",
+    "s"
+   ]
+  ]
+ },
+ {
+  "id": "kalbarri",
+  "name": "Kalbarri (Blue Holes)",
+  "area": "Mid & North WA",
+  "state": "WA",
+  "tz": "Australia/Perth",
+  "lat": -27.717,
+  "lon": 114.159,
+  "mlat": -27.717,
+  "mlon": 114.118,
+  "facing": 270,
+  "base": 13,
+  "river": 0.1,
+  "sst0": 22,
+  "entry": "Enter off the sand at Blue Holes on calm days.",
+  "depth": "1 to 6 m reef",
+  "species": "Baldchin groper, skippy, tailor, pink snapper",
+  "best": "Calm days with E wind. Murky after the Murchison River floods.",
+  "rules": "Check the zoning at Blue Holes before you spear. WA: dhufish can't be speared from shore, and demersal fish have a land-based mixed bag of 2 per person on the West Coast. Sanctuary zones in marine parks are no-take.",
+  "status": "check",
+  "fish": [
+   [
+    "trevally",
+    "o"
+   ],
+   [
+    "tailor",
+    "s"
+   ],
+   [
+    "baldchin",
+    "s"
+   ],
+   [
+    "snapper",
+    "r"
+   ],
+   [
+    "dhufish",
+    "r"
+   ]
+  ]
+ },
+ {
+  "id": "exmouth",
+  "name": "Exmouth (Ningaloo, Jurabi coast)",
+  "area": "Mid & North WA",
+  "state": "WA",
+  "tz": "Australia/Perth",
+  "lat": -21.81,
+  "lon": 114.09,
+  "mlat": -21.787,
+  "mlon": 114.06,
+  "facing": 310,
+  "base": 18,
+  "river": 0.0,
+  "sst0": 25,
+  "entry": "Drive the Yardie Creek road and enter off the beach in the lagoon.",
+  "depth": "1 to 6 m coral lagoon",
+  "species": "Spangled emperor, coral trout, trevally, Spanish mackerel",
+  "best": "Calm days with E wind and small tides.",
+  "rules": "Inside Ningaloo Marine Park. Spearfishing is banned along a long stretch of Ningaloo and in all sanctuary zones, so check the zoning map before you go. WA: dhufish can't be speared from shore, and demersal fish have a land-based mixed bag of 2 per person on the West Coast. Sanctuary zones in marine parks are no-take.",
+  "status": "check",
+  "fish": [
+   [
+    "spangled",
+    "o"
+   ],
+   [
+    "trevally",
+    "o"
+   ],
+   [
+    "coraltrout",
+    "s"
+   ],
+   [
+    "queenfish",
     "s"
    ],
    [

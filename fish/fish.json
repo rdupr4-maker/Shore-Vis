@@ -2,8 +2,8 @@
  "bream": {
   "name": "Yellowfin bream",
   "sci": "Acanthopagrus australis",
-  "qld": "Min 25 cm \u00b7 30 in total with tarwhine and pikey bream",
-  "nsw": "Min 25 cm \u00b7 10 in total with tarwhine",
+  "qld": "Min 25 cm · 30 in total with tarwhine and pikey bream",
+  "nsw": "Min 25 cm · 10 in total with tarwhine",
   "tip": "Silver with yellow tail and fins. Hangs around rocks and wash zones.",
   "img": "fish/bream.jpg",
   "credit": {
@@ -18,8 +18,8 @@
  "tarwhine": {
   "name": "Tarwhine",
   "sci": "Rhabdosargus sarba",
-  "qld": "Min 25 cm \u00b7 30 in total with bream",
-  "nsw": "Min 20 cm \u00b7 10 in total with bream",
+  "qld": "Min 25 cm · 30 in total with bream",
+  "nsw": "Min 20 cm · 10 in total with bream",
   "tip": "Like a bream with gold stripes along the body and a blunt head.",
   "img": "fish/tarwhine.jpg",
   "credit": {
@@ -34,8 +34,8 @@
  "luderick": {
   "name": "Luderick (blackfish)",
   "sci": "Girella tricuspidata",
-  "qld": "Min 30 cm \u00b7 10",
-  "nsw": "Min 27 cm \u00b7 10",
+  "qld": "Min 30 cm · 10",
+  "nsw": "Min 27 cm · 10",
   "tip": "Thin dark vertical bars. Grazes weed on rocks, often in schools near river mouths.",
   "img": "fish/luderick.jpg",
   "credit": {
@@ -50,8 +50,8 @@
  "drummer": {
   "name": "Black drummer (rock blackfish)",
   "sci": "Girella elevata",
-  "qld": "No size limit \u00b7 general limit 20",
-  "nsw": "Min 30 cm \u00b7 10",
+  "qld": "No size limit · general limit 20",
+  "nsw": "Min 30 cm · 10",
   "tip": "Dark, thick-set and powerful. Lives in white water against the rocks.",
   "img": "fish/drummer.jpg",
   "credit": {
@@ -66,8 +66,8 @@
  "tuskfish": {
   "name": "Tuskfish",
   "sci": "Choerodon spp.",
-  "qld": "Min 30 cm \u00b7 6 in total, all tuskfish",
-  "nsw": "No size limit \u00b7 general limit 20",
+  "qld": "Min 30 cm · 6 in total, all tuskfish",
+  "nsw": "No size limit · general limit 20",
   "tip": "Wrasse with blue tusk-like teeth. Venus tuskfish are the common local one.",
   "img": "fish/tuskfish.jpg",
   "credit": {
@@ -82,19 +82,22 @@
  "snapper": {
   "name": "Snapper",
   "sci": "Chrysophrys auratus",
-  "qld": "Min 35 cm \u00b7 4, only 1 over 70 cm \u00b7 winter closed season",
-  "nsw": "Min 30 cm \u00b7 10",
+  "qld": "Min 35 cm · 4, only 1 over 70 cm · winter closed season",
+  "nsw": "Min 30 cm · 10",
   "tip": "Pink with blue spots. Big ones get a hump on the head. Shy, so stalk slowly.",
   "img": null,
   "eat": 5,
   "flesh": "Sweet, flaky white flesh",
-  "cook": "Whole baked, BBQ or sashimi"
+  "cook": "Whole baked, BBQ or sashimi",
+  "vic": "Min 28 cm · 10 (max 3 over 40 cm)",
+  "sa": "South East only: 38 cm · 5. Check PIRSA for the gulfs and West Coast",
+  "wa": "West Coast 50 cm (Lancelin to Augusta) · demersal, 2 from shore"
  },
  "tailor": {
   "name": "Tailor",
   "sci": "Pomatomus saltatrix",
-  "qld": "Min 35 cm \u00b7 20",
-  "nsw": "Min 30 cm \u00b7 10",
+  "qld": "Min 35 cm · 20",
+  "nsw": "Min 30 cm · 10",
   "tip": "Green-silver with sharp teeth. Runs in schools through the wash, mostly in winter.",
   "img": "fish/tailor.jpg",
   "credit": {
@@ -104,13 +107,14 @@
   },
   "eat": 3,
   "flesh": "Soft, oily flesh that spoils fast",
-  "cook": "Eat the same day, smoked or grilled"
+  "cook": "Eat the same day, smoked or grilled",
+  "wa": "Min 30 cm · 8 (only 2 over 50 cm)"
  },
  "trevally": {
   "name": "Trevally",
   "sci": "Caranx spp.",
-  "qld": "No size limit \u00b7 20 in total, all trevally",
-  "nsw": "Silver trevally min 30 cm \u00b7 10 in total",
+  "qld": "No size limit · 20 in total, all trevally",
+  "nsw": "Silver trevally min 30 cm · 10 in total",
   "tip": "Fast silver schooling fish that swim past to check you out. Giant trevally shown.",
   "img": "fish/trevally.jpg",
   "credit": {
@@ -120,13 +124,17 @@
   },
   "eat": 2,
   "flesh": "Dark, strong-tasting flesh",
-  "cook": "Bleed it. Smaller ones as sashimi or curry"
+  "cook": "Bleed it. Smaller ones as sashimi or curry",
+  "wa": "Skippy: min 25 cm · 8",
+  "sa": "Min 24 cm · 10 in the gulfs (20 elsewhere)",
+  "tas": "Min 20 cm · 10",
+  "vic": "Not listed by VFA here. Check the VFA guide (bag 5 if unlisted)"
  },
  "kingfish": {
   "name": "Yellowtail kingfish",
   "sci": "Seriola lalandi",
-  "qld": "Min 60 cm \u00b7 2",
-  "nsw": "Min 65 cm \u00b7 5",
+  "qld": "Min 60 cm · 2",
+  "nsw": "Min 65 cm · 5",
   "tip": "Bright yellow tail and a yellow stripe down the side. Very strong, so use a float line.",
   "img": "fish/kingfish.jpg",
   "credit": {
@@ -136,13 +144,17 @@
   },
   "eat": 4,
   "flesh": "Firm, rich flesh",
-  "cook": "Sashimi or seared. Fish under 1 m eat best"
+  "cook": "Sashimi or seared. Fish under 1 m eat best",
+  "vic": "Min 60 cm · 2",
+  "sa": "Min 60 cm · 1",
+  "wa": "Min 60 cm · 3 large pelagics in total",
+  "tas": "Min 45 cm · 5"
  },
  "mackerel": {
   "name": "Spanish mackerel",
   "sci": "Scomberomorus commerson",
-  "qld": "Min 75 cm \u00b7 1 per person \u00b7 closed seasons apply",
-  "nsw": "Min 75 cm \u00b7 5",
+  "qld": "Min 75 cm · 1 per person · closed seasons apply",
+  "nsw": "Min 75 cm · 5",
   "tip": "Long, fast and silver with wavy bars. Summer visitor on clean blue-water days.",
   "img": "fish/mackerel.jpg",
   "credit": {
@@ -152,13 +164,14 @@
   },
   "eat": 5,
   "flesh": "Firm, rich white flesh",
-  "cook": "Cutlets on the BBQ, or smoked"
+  "cook": "Cutlets on the BBQ, or smoked",
+  "wa": "Min 90 cm · 3 large pelagics in total"
  },
  "coraltrout": {
   "name": "Coral trout",
   "sci": "Plectropomus leopardus",
-  "qld": "Min 38 cm \u00b7 7 in total, all trout \u00b7 reef fish closures in Oct\u2013Nov",
-  "nsw": "No size limit \u00b7 general limit 20",
+  "qld": "Min 38 cm · 7 in total, all trout · reef fish closures in Oct–Nov",
+  "nsw": "No size limit · general limit 20",
   "tip": "Red to pink with small blue spots. Hides under ledges.",
   "img": "fish/coraltrout.jpg",
   "credit": {
@@ -168,17 +181,18 @@
   },
   "eat": 5,
   "flesh": "Delicate, sweet white flesh",
-  "cook": "Steamed whole or pan-fried"
+  "cook": "Steamed whole or pan-fried",
+  "wa": "Min 45 cm · 1"
  },
  "jack": {
   "name": "Mangrove jack",
   "sci": "Lutjanus argentimaculatus",
-  "qld": "Min 35 cm \u00b7 5",
-  "nsw": "No size limit \u00b7 5",
+  "qld": "Min 35 cm · 5",
+  "nsw": "No size limit · 5",
   "tip": "Copper-red. Sits deep in structure near river walls and rock bars.",
   "img": "fish/jack.jpg",
   "credit": {
-   "artist": "Fanchon Varenne (IFREMER, D\u00e9l\u00e9gation oc\u00e9an Indien (DOI), D\u00e9partement Ressources ",
+   "artist": "Fanchon Varenne (IFREMER, Délégation océan Indien (DOI), Département Ressources ",
    "license": "CC BY 4.0",
    "page": "https://commons.wikimedia.org/wiki/File:Vivaneau_des_mangroves_(Lutjanus_argentimaculatus)_(Ifremer_00761-87296).jpg"
   },
@@ -189,8 +203,8 @@
  "flathead": {
   "name": "Dusky flathead",
   "sci": "Platycephalus fuscus",
-  "qld": "40\u201375 cm only \u00b7 5",
-  "nsw": "36\u201370 cm only \u00b7 5",
+  "qld": "40–75 cm only · 5",
+  "nsw": "36–70 cm only · 5",
   "tip": "Lies buried in sand at the edge of the reef. Look for eyes in the sand.",
   "img": "fish/flathead.jpg",
   "credit": {
@@ -200,13 +214,15 @@
   },
   "eat": 5,
   "flesh": "Mild, flaky white flesh",
-  "cook": "Beer-battered or crumbed fillets"
+  "cook": "Beer-battered or crumbed fillets",
+  "vic": "Not listed by VFA here. Check the VFA guide (bag 5 if unlisted)",
+  "tas": "Sand flathead: closed in the South East zone. East 35–40 cm · 5"
  },
  "sweetlip": {
   "name": "Grass emperor (sweetlip)",
   "sci": "Lethrinus laticaudis",
-  "qld": "Min 30 cm \u00b7 10",
-  "nsw": "No size limit \u00b7 general limit 20",
+  "qld": "Min 30 cm · 10",
+  "nsw": "No size limit · general limit 20",
   "tip": "Olive with blue lines on the face. Cruises weedy reef and sand edges.",
   "img": "fish/sweetlip.jpg",
   "credit": {
@@ -221,8 +237,8 @@
  "parrotfish": {
   "name": "Parrotfish",
   "sci": "Scarus spp.",
-  "qld": "Min 25 cm \u00b7 5 per species",
-  "nsw": "No size limit \u00b7 general limit 20",
+  "qld": "Min 25 cm · 5 per species",
+  "nsw": "No size limit · general limit 20",
   "tip": "Bright blue-green with a beak. Easy to approach. Blue-barred parrotfish shown.",
   "img": "fish/parrotfish.jpg",
   "credit": {
@@ -237,8 +253,8 @@
  "queenfish": {
   "name": "Giant queenfish",
   "sci": "Scomberoides commersonnianus",
-  "qld": "Min 50 cm \u00b7 5",
-  "nsw": "No size limit \u00b7 general limit 20",
+  "qld": "Min 50 cm · 5",
+  "nsw": "No size limit · general limit 20",
   "tip": "Silver with dark blotches along the side. Patrols river mouths and headlands.",
   "img": "fish/queenfish.jpg",
   "credit": {
@@ -248,12 +264,13 @@
   },
   "eat": 3,
   "flesh": "Firm, slightly dry flesh",
-  "cook": "Sashimi, or marinate before grilling"
+  "cook": "Sashimi, or marinate before grilling",
+  "wa": "Check the DPIRD guide"
  },
  "groper": {
   "name": "Eastern blue groper",
   "sci": "Achoerodus viridis",
-  "qld": "No size limit \u00b7 general limit 20 (rare in QLD)",
+  "qld": "No size limit · general limit 20 (rare in QLD)",
   "nsw": "NO TAKE. Release only, never spear",
   "tip": "Big, curious blue or brown wrasse. Protected in NSW, so look but don't shoot.",
   "protected": "nsw",
@@ -266,5 +283,159 @@
   "eat": 3,
   "flesh": "Firm white flesh",
   "cook": "Protected in NSW. Don't take one"
+ },
+ "kgwhiting": {
+  "name": "King George whiting",
+  "sci": "Sillaginodes punctatus",
+  "vic": "Min 27 cm · 20 (keep whole until off the water)",
+  "sa": "Gulfs 32 cm · 5. West Coast and South East 30–32 cm · 10",
+  "wa": "Min 28 cm · 12",
+  "tip": "Spotted, sandy-coloured fish that cruises over sand and seagrass beside reef. Stay low and still.",
+  "eat": 5,
+  "flesh": "Sweet, white, fine flakes",
+  "cook": "Crumbed or pan-fried in butter",
+  "img": null
+ },
+ "salmon": {
+  "name": "Australian salmon",
+  "sci": "Arripis truttaceus / A. trutta",
+  "vic": "Not listed by VFA here. Check the VFA guide (bag 5 if unlisted)",
+  "sa": "21–35 cm · 20. Over 35 cm · 10",
+  "tas": "Min 20 cm · 15",
+  "wa": "Check the DPIRD guide",
+  "tip": "Fast silver schools in the wash. Bleed them straight away.",
+  "eat": 2,
+  "flesh": "Dark, strong-tasting flesh",
+  "cook": "Bleed and ice, then smoke or make fish cakes",
+  "img": null
+ },
+ "sweep": {
+  "name": "Sweep",
+  "sci": "Scorpis aequipinnis",
+  "vic": "Not listed by VFA here. Check the VFA guide (bag 5 if unlisted)",
+  "sa": "Min 24 cm · 10 in the gulfs (20 elsewhere)",
+  "tas": "Not listed. 5 per day (unlisted scalefish)",
+  "tip": "Blue-grey, deep-bodied schooling fish that hangs mid-water off reef edges.",
+  "eat": 3,
+  "flesh": "White and mild",
+  "cook": "Skin off and fry or bake",
+  "img": null
+ },
+ "wrasse": {
+  "name": "Blue-throat & purple wrasse",
+  "sci": "Notolabrus tetricus / N. fucicola",
+  "vic": "Not listed by VFA here. Check the VFA guide (bag 5 if unlisted)",
+  "sa": "Min 25 cm · 3 in the gulfs (5 elsewhere)",
+  "tas": "Min 30 cm · 5",
+  "tip": "Curious reef fish that often swims right up to you.",
+  "eat": 2,
+  "flesh": "Soft white flesh",
+  "cook": "Fish cakes or curry",
+  "img": null
+ },
+ "bandedmorwong": {
+  "name": "Banded morwong",
+  "sci": "Cheilodactylus spectabilis",
+  "tas": "36–46 cm slot · 2 (closed season applies)",
+  "tip": "Big striped fish that rests on the bottom. Very slow growing, so take only what you need.",
+  "eat": 3,
+  "flesh": "Firm, white",
+  "cook": "Bake or steam whole",
+  "img": null
+ },
+ "trumpeter": {
+  "name": "Bastard trumpeter",
+  "sci": "Latridopsis forsteri",
+  "tas": "East: min 42 cm · 2. West: 5",
+  "tip": "Silver-bronze schooling fish over kelp reef.",
+  "eat": 4,
+  "flesh": "Rich, oily white flesh",
+  "cook": "Grill or smoke",
+  "img": null
+ },
+ "bluemorwong": {
+  "name": "Blue morwong (queen snapper)",
+  "sci": "Nemadactylus valenciennesi",
+  "sa": "Min 38 cm · 3 in the gulfs (5 elsewhere)",
+  "wa": "Demersal: 2 in total from shore on the West Coast",
+  "tip": "Blue with yellow lines on the face. Feeds on the sand at the reef edge.",
+  "eat": 4,
+  "flesh": "Firm, white, mild",
+  "cook": "Pan-fry or bake",
+  "img": null
+ },
+ "harlequin": {
+  "name": "Harlequin fish",
+  "sci": "Othos dentex",
+  "sa": "No size limit · 1 in the gulfs (2 elsewhere)",
+  "tip": "Spotted orange cod that hides in caves. Slow growing.",
+  "eat": 4,
+  "flesh": "Firm white",
+  "cook": "Bake or fry",
+  "img": null
+ },
+ "wbgroper": {
+  "name": "Western blue groper",
+  "sci": "Achoerodus gouldii",
+  "sa": "Protected in the gulfs. Elsewhere 60–100 cm · 1",
+  "wa": "Min 50 cm · 1",
+  "tip": "Huge, curious blue or brown wrasse. Big ones are decades old, so most divers leave them.",
+  "eat": 3,
+  "flesh": "Firm, coarse white flesh",
+  "cook": "Curry or fish cakes",
+  "img": null
+ },
+ "samson": {
+  "name": "Samson fish",
+  "sci": "Seriola hippos",
+  "sa": "Min 88 cm · 1",
+  "wa": "Min 60 cm · 3 large pelagics in total",
+  "tip": "Powerful amberjack that cruises reef edges. Hold on tight.",
+  "eat": 3,
+  "flesh": "Firm; big ones get coarse",
+  "cook": "Sashimi when small, otherwise grill",
+  "img": null
+ },
+ "herring": {
+  "name": "Australian herring",
+  "sci": "Arripis georgianus",
+  "wa": "No size limit · 20",
+  "sa": "Check PIRSA",
+  "tip": "Small silver schooling fish in the shallows.",
+  "eat": 3,
+  "flesh": "Soft, oily",
+  "cook": "Fry whole or use as bait",
+  "img": null
+ },
+ "baldchin": {
+  "name": "Baldchin groper",
+  "sci": "Choerodon rubescens",
+  "wa": "Demersal: 2 from shore on the West Coast. Closed seasons apply",
+  "tip": "Big tuskfish with a white chin. Hides in limestone ledges.",
+  "eat": 5,
+  "flesh": "Firm, sweet white flesh",
+  "cook": "Bake or pan-fry",
+  "img": null
+ },
+ "dhufish": {
+  "name": "WA dhufish",
+  "sci": "Glaucosoma hebraicum",
+  "wa": "Can't be speared from shore",
+  "protected": "wa",
+  "tip": "Iconic WA demersal fish. Spearing it from shore is banned, so leave it.",
+  "eat": 5,
+  "flesh": "Prized white flesh",
+  "cook": "Not to be speared",
+  "img": null
+ },
+ "spangled": {
+  "name": "Spangled emperor",
+  "sci": "Lethrinus nebulosus",
+  "wa": "Min 40 cm · 4 demersals in total (outside West Coast)",
+  "tip": "Blue-spotted emperor over sand and coral in the lagoon.",
+  "eat": 5,
+  "flesh": "Firm, sweet white",
+  "cook": "Grill or bake whole",
+  "img": null
  }
 }

@@ -1,7 +1,7 @@
 {
   "name": "Shore Vis",
   "short_name": "Shore Vis",
-  "description": "Shore spearfishing visibility forecasts for SE Queensland and northern NSW.",
+  "description": "Shore spearfishing visibility forecasts for the whole Australian coast.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
